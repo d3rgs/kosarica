@@ -1,10 +1,10 @@
 {
- "generatedAt": "2026-12-11T06:34:49.607Z",
+ "generatedAt": "2026-12-12T06:25:48.221Z",
  "stores": {
   "Hofer": {
    "ok": true,
    "offers": 10,
-   "candidates": 504,
+   "candidates": 505,
    "pages": 16,
    "pagesOk": 16,
    "error": null,
@@ -17,12 +17,12 @@
     "Kuhinjske brisače: ni količine",
     "Pralni prašek: ni količine"
    ],
-   "checkedAt": "2026-12-11T06:34:49.607Z"
+   "checkedAt": "2026-12-12T06:25:48.221Z"
   },
   "Mercator": {
    "ok": true,
-   "offers": 654,
-   "candidates": 1481,
+   "offers": 651,
+   "candidates": 1478,
    "pages": 64,
    "pagesOk": 64,
    "error": null,
@@ -41,11 +41,11 @@
     "Jodirana fino mleta morska sol, Piranske: primerjalna cena 2.15 ≠ 2.69",
     "Jodirana fino mleta sol, Piranske Soline: primerjalna cena 2.52 ≠ 3.19"
    ],
-   "checkedAt": "2026-12-11T06:34:49.607Z"
+   "checkedAt": "2026-12-12T06:25:48.221Z"
   },
   "SPAR": {
    "ok": true,
-   "offers": 528,
+   "offers": 523,
    "candidates": 1855,
    "pages": 64,
    "pagesOk": 64,
@@ -65,23 +65,23 @@
     "KAKI POREKLO SLOVENIJA, 1KG: primerjalna cena 3.39 ≠ 2.71",
     "KAKI VANILIJA PERSIMON, TEHTANO, ENOTA 5: primerjalna cena 2.99 ≠ 1.50"
    ],
-   "checkedAt": "2026-12-11T06:34:49.607Z"
+   "checkedAt": "2026-12-12T06:25:48.221Z"
   },
   "Lidl": {
    "ok": true,
-   "offers": 5,
-   "candidates": 122,
+   "offers": 10,
+   "candidates": 196,
    "pages": 12,
    "pagesOk": 12,
    "error": null,
    "errors": [],
    "rejected": [],
-   "checkedAt": "2026-12-11T06:34:49.607Z"
+   "checkedAt": "2026-12-12T06:25:48.221Z"
   },
   "Tuš": {
    "ok": true,
    "offers": 105,
-   "candidates": 1794,
+   "candidates": 1795,
    "pages": 18,
    "pagesOk": 18,
    "error": null,
@@ -100,7 +100,7 @@
     "Pralni prašek Perwoll gel, Renew Blossom: pakiranje",
     "Pralni prašek Perwoll gel, Renew Black, : pakiranje"
    ],
-   "checkedAt": "2026-12-11T06:34:49.607Z"
+   "checkedAt": "2026-12-12T06:25:48.221Z"
   },
   "Eurospin": {
    "ok": true,
@@ -113,15 +113,15 @@
    "rejected": [
     "TABLETE ZA POMIVALNI STROJ, Z VONJEM LIM: pakiranje"
    ],
-   "checkedAt": "2026-12-11T06:34:49.607Z"
+   "checkedAt": "2026-12-12T06:25:48.221Z"
   }
  },
  "images": {
-  "store": 371,
+  "store": 377,
   "off": 0,
-  "none": 5,
+  "none": 6,
   "cached": 4,
-  "skipped": 151
+  "skipped": 152
  },
  "outliers": [
   "Hofer: Ovseni kosmiči XXL 1.37 (mediana 5.78)",
@@ -133,13 +133,13 @@
   "Mercator: Fino mleta kristalna himalajska sol, Nat 5.78 (mediana 0.98)",
   "Mercator: Jodirana fino mleta morska sol, Droga, 2 3.96 (mediana 0.98)",
   "Mercator: Papirnate brisače, Daisy, 2-slojne, 4/1 0.37 (mediana 1.84)",
-  "Mercator: Šampon za odstranjevanje uši Paranit, 20 74.95 (mediana 12.47)",
-  "Mercator: Piling šampon, Naturavit, 150 ml 63.93 (mediana 12.47)",
-  "Mercator: Šampon za lase, kopriva, Daisy, 1 l 1.49 (mediana 12.47)",
-  "Mercator: Bio gel za prhanje 2v1, konoplja, aloe v 39.95 (mediana 9.19)",
+  "Mercator: Šampon za odstranjevanje uši Paranit, 20 74.95 (mediana 12.76)",
+  "Mercator: Piling šampon, Naturavit, 150 ml 63.93 (mediana 12.76)",
   "Mercator: Bio gel za prhanje, ognjič, žajbelj in s 39.95 (mediana 9.19)",
+  "Mercator: Šampon za lase, kopriva, Daisy, 1 l 1.49 (mediana 12.76)",
   "Mercator: Bio gel za prhanje, korenček in vanilija 39.95 (mediana 9.19)",
-  "Mercator: Šampon za lase, kamilica, Daisy, 1 l 1.49 (mediana 12.47)",
+  "Mercator: Šampon za lase, kamilica, Daisy, 1 l 1.49 (mediana 12.76)",
+  "Mercator: Bio gel za prhanje 2v1, konoplja, aloe v 39.95 (mediana 9.19)",
   "Mercator: Bio gel za prhanje, ognjič, žajbelj in s 39.95 (mediana 9.19)",
   "Mercator: Bio gel za prhanje, korenček in vanilija 39.95 (mediana 9.19)",
   "Mercator: Bio gel za prhanje 2v1, konoplja, aloe v 39.95 (mediana 9.19)",
@@ -157,24 +157,24 @@
   "SPAR: PRALNI PRAŠEK, S-BUDGET, 40PRANJ, 4KG 1.10 (mediana 5.89)",
   "SPAR: PRALNI PRAŠEK, S-BUDGET, 40PRANJ, 4KG 1.10 (mediana 5.89)",
   "SPAR: PAPIRNATE BRISAČE, 2 SLOJNE, S-BUDGET, 4 0.32 (mediana 1.84)",
-  "SPAR: ENERGIJSKI ŠAMPON, VICHY, 400ML 51.90 (mediana 12.47)",
-  "SPAR: ŠAMPON ZA LASE S KOLAGENOM, SILKI, 200ML 49.95 (mediana 12.47)",
-  "SPAR: ŠAMPON PROTI PRHLJAJU, VICHY, 390ML 53.23 (mediana 12.47)",
-  "SPAR: ŠAMPON ZA KODRASTE LASE, SILKI, 200ML 59.95 (mediana 12.47)",
+  "SPAR: ENERGIJSKI ŠAMPON, VICHY, 400ML 51.90 (mediana 12.76)",
+  "SPAR: ŠAMPON PROTI PRHLJAJU, VICHY, 390ML 53.23 (mediana 12.76)",
+  "SPAR: ŠAMPON ZA KODRASTE LASE, SILKI, 200ML 59.95 (mediana 12.76)",
   "SPAR: GEL ZA PRHANJE SPORT, S-BUDGET, 1L 1.35 (mediana 9.19)",
   "SPAR: GEL ZA PRHANJE HAPPINESS, WELEDA, 200ML 42.95 (mediana 9.19)",
   "SPAR: GEL ZA PRHANJE ENERGY, WELEDA, 200ML 42.95 (mediana 9.19)",
   "SPAR: GEL ZA PRHANJE - LIMONA, WELEDA, 200ML 42.95 (mediana 9.19)",
+  "SPAR: GEL ZA PRHANJE ARNIKA SPORT, WELEDA, 200 42.95 (mediana 9.19)",
   "SPAR: TEKOČE MILO MLEKO IN MED, BEAUTY KISS, 1 1.49 (mediana 6.58)",
   "SPAR: TEKOČE MILO MED IN MLEKO, S-BUDGET, 1L 1.19 (mediana 6.58)",
   "SPAR: TEKOČE MILO INGVER IN LIMONA, S-BUDGET,  1.19 (mediana 6.58)",
   "SPAR: VREČKE ZA SMETI PISKAR, 10L, 50/1 0.04 (mediana 0.23)",
-  "Tuš: Toaletni papir Violeta, vlaž., ognjič, 6 0.04 (mediana 0.44)",
-  "Tuš: Šampon Cvet, zeleno jabolko, 1 l 3.09 (mediana 12.47)",
+  "Lidl: Toaletni papir 6.99 (mediana 0.47)",
+  "Tuš: Toaletni papir Violeta, vlažni Kids, 60/ 0.04 (mediana 0.47)",
+  "Tuš: Toaletni papir Violeta, vlaž., ognjič, 6 0.03 (mediana 0.47)",
   "Tuš: Pralni prašek Persil, Discs Color Box, 3 26.36 (mediana 5.89)",
   "Tuš: Pralni prašek Persil, Discs Universal De 26.36 (mediana 5.89)",
-  "Tuš: Toaletni papir Violeta, vlažni Kids, 60/ 0.03 (mediana 0.44)",
-  "Tuš: Šampon Cvet, za oslabljene lase, pivo &  3.09 (mediana 12.47)"
+  "Tuš: Šampon Cvet, za oslabljene lase, pivo &  3.09 (mediana 12.76)"
  ],
  "offers": [
   {
@@ -541,7 +541,7 @@
    "kind": "redna",
    "url": "https://www.hofer.si/izdelek/okus-podezelja-sveze-goveje-mleto-meso-000000000000310861",
    "img": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/png/scaleWidth/400/52d28563-1932-4f65-9124-35232e44d246/okus-podezelja-sveze-goveje-mleto-meso",
-   "checkedAt": "2026-12-11T06:34:49.607Z",
+   "checkedAt": "2026-12-12T06:25:48.221Z",
    "matchConfidence": "medium",
    "unitText": "9,98 €/1 kg",
    "fs": "2026-11-16",
@@ -592,7 +592,7 @@
    "kind": "redna",
    "url": "https://online.spar.si/p/banane-tehtano-enota-500g-11638",
    "img": "https://cdn1.interspar.at/cachableservlets/articleImage.dam/si/11638/mb_sub.jpg",
-   "checkedAt": "2026-12-11T06:34:49.607Z",
+   "checkedAt": "2026-12-12T06:25:48.221Z",
    "matchConfidence": "medium",
    "unitText": "1,49 €/KG",
    "fs": "2026-11-16",
@@ -629,7 +629,7 @@
    "kind": "redna",
    "url": "https://online.spar.si/p/bio-banane-spar-naturpur-tehtano-enota-500g-568097",
    "img": "https://cdn1.interspar.at/cachableservlets/articleImage.dam/si/568097/mb_sub.jpg",
-   "checkedAt": "2026-12-11T06:34:49.607Z",
+   "checkedAt": "2026-12-12T06:25:48.221Z",
    "matchConfidence": "medium",
    "unitText": "1,79 €/KG",
    "fs": "2026-11-16",
@@ -697,7 +697,7 @@
    "kind": "redna",
    "url": "https://online.spar.si/p/domaca-skuta-nepasirana-posneta-zelene-doline-500g-377207",
    "img": "https://cdn1.interspar.at/cachableservlets/articleImage.dam/si/377207/mb_sub.jpg",
-   "checkedAt": "2026-12-10T06:44:46.268Z",
+   "checkedAt": "2026-12-12T06:25:48.221Z",
    "matchConfidence": "medium",
    "unitText": "6,56 €/KG",
    "fs": "2026-11-14",
@@ -722,7 +722,7 @@
    "kind": "redna",
    "url": "https://online.spar.si/p/pripravek-mletega-mesa-svinjsko-in-goveje-spar-630g-xxl-599895",
    "img": "https://cdn1.interspar.at/cachableservlets/articleImage.dam/si/599895/mb_sub.jpg",
-   "checkedAt": "2026-12-11T06:34:49.607Z",
+   "checkedAt": "2026-12-12T06:25:48.221Z",
    "matchConfidence": "medium",
    "unitText": "9,35 €/KG",
    "fs": "2026-11-16",
@@ -751,7 +751,7 @@
    "kind": "redna",
    "url": "https://online.spar.si/p/mleto-goveje-meso-s-budget-500g-613349",
    "img": "https://cdn1.interspar.at/cachableservlets/articleImage.dam/si/613349/mb_sub.jpg",
-   "checkedAt": "2026-12-11T06:34:49.607Z",
+   "checkedAt": "2026-12-12T06:25:48.221Z",
    "matchConfidence": "medium",
    "unitText": "9,98 €/KG",
    "fs": "2026-11-16",
@@ -793,7 +793,7 @@
    "kind": "redna",
    "url": "https://online.spar.si/p/zacimbna-mesanica-za-pripravo-mletega-mesa-s-budget-80g-621537",
    "img": "https://cdn1.interspar.at/cachableservlets/articleImage.dam/si/621537/mb_sub.jpg",
-   "checkedAt": "2026-12-11T06:34:49.607Z",
+   "checkedAt": "2026-12-12T06:25:48.221Z",
    "matchConfidence": "medium",
    "unitText": "4,63 €/KG",
    "fs": "2026-11-16",
@@ -818,7 +818,7 @@
    "kind": "redna",
    "url": "https://online.spar.si/p/mleto-mesano-meso-svinjsko-in-goveje-spar-480g-551053",
    "img": "https://cdn1.interspar.at/cachableservlets/articleImage.dam/si/551053/mb_sub.jpg",
-   "checkedAt": "2026-12-11T06:34:49.607Z",
+   "checkedAt": "2026-12-12T06:25:48.221Z",
    "matchConfidence": "medium",
    "unitText": "8,31 €/KG",
    "fs": "2026-11-16",
@@ -993,7 +993,7 @@
    "kind": "redna",
    "url": "https://online.spar.si/p/bio-ovseni-kosmici-rahli-spar-naturpur-500g-591531",
    "img": "https://cdn1.interspar.at/cachableservlets/articleImage.dam/si/591531/mb_sub.jpg",
-   "checkedAt": "2026-12-11T06:34:49.607Z",
+   "checkedAt": "2026-12-12T06:25:48.221Z",
    "matchConfidence": "medium",
    "unitText": "2,38 €/KG",
    "fs": "2026-11-16",
@@ -1018,7 +1018,7 @@
    "kind": "redna",
    "url": "https://online.spar.si/p/bio-ovseni-kosmici-spar-naturpur-500g-562821",
    "img": "https://cdn1.interspar.at/cachableservlets/articleImage.dam/si/562821/mb_sub.jpg",
-   "checkedAt": "2026-12-11T06:34:49.607Z",
+   "checkedAt": "2026-12-12T06:25:48.221Z",
    "matchConfidence": "medium",
    "unitText": "2,38 €/KG",
    "fs": "2026-11-16",
@@ -1043,7 +1043,7 @@
    "kind": "redna",
    "url": "https://online.spar.si/p/hrustljavi-musli-s-polnozrnatimi-ovsenimi-kosmici-spar-600g-664395",
    "img": "https://cdn1.interspar.at/cachableservlets/articleImage.dam/si/664395/mb_sub.jpg",
-   "checkedAt": "2026-12-11T06:34:49.607Z",
+   "checkedAt": "2026-12-12T06:25:48.221Z",
    "matchConfidence": "medium",
    "unitText": "3,62 €/KG",
    "fs": "2026-11-16",
@@ -1068,7 +1068,7 @@
    "kind": "redna",
    "url": "https://online.spar.si/p/trajno-mleko-15-s-budget-1l-348636",
    "img": "https://cdn1.interspar.at/cachableservlets/articleImage.dam/si/348636/mb_sub.jpg",
-   "checkedAt": "2026-12-11T06:34:49.607Z",
+   "checkedAt": "2026-12-12T06:25:48.221Z",
    "matchConfidence": "medium",
    "unitText": "0,79 €/L",
    "fs": "2026-11-16",
@@ -1093,7 +1093,7 @@
    "kind": "redna",
    "url": "https://online.spar.si/p/trajno-mleko-15-spar-1l-270242",
    "img": "https://cdn1.interspar.at/cachableservlets/articleImage.dam/si/270242/mb_sub.jpg",
-   "checkedAt": "2026-12-11T06:34:49.607Z",
+   "checkedAt": "2026-12-12T06:25:48.221Z",
    "matchConfidence": "medium",
    "unitText": "0,89 €/L",
    "fs": "2026-11-16",
@@ -1129,7 +1129,7 @@
    "kind": "akcija",
    "url": "https://online.spar.si/p/alpsko-mleko-15-mm-6x1l-481110",
    "img": "https://cdn1.interspar.at/cachableservlets/articleImage.dam/si/481110/mb_sub.jpg",
-   "checkedAt": "2026-12-11T06:34:49.607Z",
+   "checkedAt": "2026-12-12T06:25:48.221Z",
    "matchConfidence": "medium",
    "unitText": "6L (L za 1,00 €) (PC30 L za 0,95 €).",
    "fs": "2026-11-16",
@@ -1212,7 +1212,7 @@
    "kind": "redna",
    "url": "https://online.spar.si/p/proteinska-tortilja-mexicana-370g-667435",
    "img": "https://cdn1.interspar.at/cachableservlets/articleImage.dam/si/667435/mb_sub.jpg",
-   "checkedAt": "2026-12-11T06:34:49.607Z",
+   "checkedAt": "2026-12-12T06:25:48.221Z",
    "matchConfidence": "medium",
    "unitText": "6,46 €/KG",
    "fs": "2026-11-16",
@@ -1237,7 +1237,7 @@
    "kind": "redna",
    "url": "https://online.spar.si/p/bucke-tehtano-500g-48200",
    "img": "https://cdn1.interspar.at/cachableservlets/articleImage.dam/si/48200/mb_sub.jpg",
-   "checkedAt": "2026-12-11T06:34:49.607Z",
+   "checkedAt": "2026-12-12T06:25:48.221Z",
    "matchConfidence": "medium",
    "unitText": "2,49 €/KG",
    "fs": "2026-11-16",
@@ -1274,7 +1274,7 @@
    "kind": "redna",
    "url": "https://online.spar.si/p/bio-bucke-naturpur-500g-485121",
    "img": "https://cdn1.interspar.at/cachableservlets/articleImage.dam/si/485121/mb_sub.jpg",
-   "checkedAt": "2026-12-11T06:34:49.607Z",
+   "checkedAt": "2026-12-12T06:25:48.221Z",
    "matchConfidence": "medium",
    "unitText": "3,98 €/KG",
    "fs": "2026-11-16",
@@ -1299,7 +1299,7 @@
    "kind": "redna",
    "url": "https://online.spar.si/p/kumare-tehtano-enota-500g-11652",
    "img": "https://cdn1.interspar.at/cachableservlets/articleImage.dam/si/11652/mb_sub.jpg",
-   "checkedAt": "2026-12-11T06:34:49.607Z",
+   "checkedAt": "2026-12-12T06:25:48.221Z",
    "matchConfidence": "medium",
    "unitText": "1,99 €/KG",
    "fs": "2026-11-16",
@@ -1332,7 +1332,7 @@
    "kind": "redna",
    "url": "https://online.spar.si/p/dolge-kumare-tehtano-enota-500g-325222",
    "img": "https://cdn1.interspar.at/cachableservlets/articleImage.dam/si/325222/mb_sub.jpg",
-   "checkedAt": "2026-12-11T06:34:49.607Z",
+   "checkedAt": "2026-12-12T06:25:48.221Z",
    "matchConfidence": "medium",
    "unitText": "2,49 €/KG",
    "fs": "2026-11-16",
@@ -1357,7 +1357,7 @@
    "kind": "redna",
    "url": "https://online.spar.si/p/maline-spar-250g-639628",
    "img": "https://cdn1.interspar.at/cachableservlets/articleImage.dam/si/639628/mb_sub.jpg",
-   "checkedAt": "2026-12-11T06:34:49.607Z",
+   "checkedAt": "2026-12-12T06:25:48.221Z",
    "matchConfidence": "medium",
    "unitText": "13,36 €/KG",
    "fs": "2026-11-16",
@@ -1382,7 +1382,7 @@
    "kind": "redna",
    "url": "https://online.spar.si/p/maline-125g-215209",
    "img": "https://cdn1.interspar.at/cachableservlets/articleImage.dam/si/215209/mb_sub.jpg",
-   "checkedAt": "2026-12-11T06:34:49.607Z",
+   "checkedAt": "2026-12-12T06:25:48.221Z",
    "matchConfidence": "medium",
    "unitText": "21,52 €/KG",
    "fs": "2026-11-16",
@@ -1411,7 +1411,7 @@
    "kind": "redna",
    "url": "https://online.spar.si/p/maline-natureta-450g-246671",
    "img": "https://cdn1.interspar.at/cachableservlets/articleImage.dam/si/246671/mb_sub.jpg",
-   "checkedAt": "2026-12-11T06:34:49.607Z",
+   "checkedAt": "2026-12-12T06:25:48.221Z",
    "matchConfidence": "medium",
    "unitText": "19,98 €/KG",
    "fs": "2026-11-16",
@@ -1461,7 +1461,7 @@
    "kind": "redna",
    "url": "https://online.spar.si/p/zacimbna-mesanica-provansalska-zelisca-kotanyi-25g-102952",
    "img": "https://cdn1.interspar.at/cachableservlets/articleImage.dam/si/102952/mb_sub.jpg",
-   "checkedAt": "2026-12-11T06:34:49.607Z",
+   "checkedAt": "2026-12-12T06:25:48.221Z",
    "matchConfidence": "medium",
    "unitText": "71,60 €/KG",
    "fs": "2026-11-16",
@@ -1486,7 +1486,7 @@
    "kind": "redna",
    "url": "https://online.spar.si/p/curry-mesanica-zacimb-maestro-40g-528730",
    "img": "https://cdn1.interspar.at/cachableservlets/articleImage.dam/si/528730/mb_sub.jpg",
-   "checkedAt": "2026-12-11T06:34:49.607Z",
+   "checkedAt": "2026-12-12T06:25:48.221Z",
    "matchConfidence": "medium",
    "unitText": "34,75 €/KG",
    "fs": "2026-11-16",
@@ -1603,7 +1603,7 @@
    "kind": "redna",
    "url": "https://online.spar.si/p/jodirana-morska-sol-rafinirana-fino-mleta-despar-1kg-623038",
    "img": "https://cdn1.interspar.at/cachableservlets/articleImage.dam/si/623038/mb_sub.jpg",
-   "checkedAt": "2026-12-11T06:34:49.607Z",
+   "checkedAt": "2026-12-12T06:25:48.221Z",
    "matchConfidence": "medium",
    "imgSource": "trgovina",
    "unitText": "0,43 €/KG",
@@ -1724,7 +1724,7 @@
    "kind": "redna",
    "url": "https://online.spar.si/p/kajenski-poper-mleti-kotanyi-38g-102950",
    "img": "https://cdn1.interspar.at/cachableservlets/articleImage.dam/si/102950/mb_sub.jpg",
-   "checkedAt": "2026-12-11T06:34:49.607Z",
+   "checkedAt": "2026-12-12T06:25:48.221Z",
    "matchConfidence": "medium",
    "unitText": "52,37 €/KG",
    "fs": "2026-11-16",
@@ -1749,7 +1749,7 @@
    "kind": "redna",
    "url": "https://online.spar.si/p/kajenski-poper-mleti-maestro-38g-527579",
    "img": "https://cdn1.interspar.at/cachableservlets/articleImage.dam/si/527579/mb_sub.jpg",
-   "checkedAt": "2026-12-11T06:34:49.607Z",
+   "checkedAt": "2026-12-12T06:25:48.221Z",
    "matchConfidence": "medium",
    "unitText": "52,37 €/KG",
    "fs": "2026-11-16",
@@ -1774,7 +1774,7 @@
    "kind": "redna",
    "url": "https://online.spar.si/p/tunina-v-lastnem-soku-despar-3x80g-452009",
    "img": "https://cdn1.interspar.at/cachableservlets/articleImage.dam/si/452009/mb_sub.jpg",
-   "checkedAt": "2026-12-11T06:34:49.607Z",
+   "checkedAt": "2026-12-12T06:25:48.221Z",
    "matchConfidence": "medium",
    "unitText": "11,21 €/KG",
    "fs": "2026-11-16",
@@ -1799,7 +1799,7 @@
    "kind": "redna",
    "url": "https://online.spar.si/p/tuna-v-lastnem-soku-zero-fat-free-calvo-3x65g-587420",
    "img": "https://cdn1.interspar.at/cachableservlets/articleImage.dam/si/587420/mb_sub.jpg",
-   "checkedAt": "2026-12-11T06:34:49.607Z",
+   "checkedAt": "2026-12-12T06:25:48.221Z",
    "matchConfidence": "medium",
    "unitText": "25,59 €/KG",
    "fs": "2026-11-16",
@@ -1824,7 +1824,7 @@
    "kind": "redna",
    "url": "https://online.spar.si/p/tuna-v-lastnem-soku-pro-calvo-3x65g-669791",
    "img": "https://cdn1.interspar.at/cachableservlets/articleImage.dam/si/669791/mb_sub.jpg",
-   "checkedAt": "2026-12-11T06:34:49.607Z",
+   "checkedAt": "2026-12-12T06:25:48.221Z",
    "matchConfidence": "medium",
    "unitText": "25,59 €/KG",
    "fs": "2026-11-16",
@@ -1874,7 +1874,7 @@
    "kind": "redna",
    "url": "https://online.spar.si/p/jajca-velikost-m-s-budget-181-680390",
    "img": "https://cdn1.interspar.at/cachableservlets/articleImage.dam/si/680390/mb_sub.jpg",
-   "checkedAt": "2026-12-11T06:34:49.607Z",
+   "checkedAt": "2026-12-12T06:25:48.221Z",
    "matchConfidence": "medium",
    "unitText": "0,21 €/KOS",
    "fs": "2026-11-16",
@@ -1899,7 +1899,7 @@
    "kind": "redna",
    "url": "https://online.spar.si/p/jajca-hlevska-reja-m-s-budget-101-576285",
    "img": "https://cdn1.interspar.at/cachableservlets/articleImage.dam/si/576285/mb_sub.jpg",
-   "checkedAt": "2026-12-11T06:34:49.607Z",
+   "checkedAt": "2026-12-12T06:25:48.221Z",
    "matchConfidence": "medium",
    "unitText": "0,22 €/KOS",
    "fs": "2026-11-16",
@@ -1924,7 +1924,7 @@
    "kind": "redna",
    "url": "https://online.spar.si/p/jajca-velikost-l-s-budget-181-680337",
    "img": "https://cdn1.interspar.at/cachableservlets/articleImage.dam/si/680337/mb_sub.jpg",
-   "checkedAt": "2026-12-11T06:34:49.607Z",
+   "checkedAt": "2026-12-12T06:25:48.221Z",
    "matchConfidence": "medium",
    "unitText": "0,23 €/KOS",
    "fs": "2026-11-16",
@@ -1949,7 +1949,7 @@
    "kind": "redna",
    "url": "https://online.spar.si/p/jajca-hlevska-reja-l-s-budget-101-532511",
    "img": "https://cdn1.interspar.at/cachableservlets/articleImage.dam/si/532511/mb_sub.jpg",
-   "checkedAt": "2026-12-11T06:34:49.607Z",
+   "checkedAt": "2026-12-12T06:25:48.221Z",
    "matchConfidence": "medium",
    "unitText": "0,26 €/KOS",
    "fs": "2026-11-16",
@@ -2071,7 +2071,7 @@
    "kind": "redna",
    "url": "https://mercatoronline.si/izdelek/16649957/banane",
    "img": "https://mercatoronline.si/img/cache/products/5636/product_small_image/00653884.jpg",
-   "checkedAt": "2026-12-11T06:34:49.607Z",
+   "checkedAt": "2026-12-12T06:25:48.221Z",
    "matchConfidence": "medium",
    "unitText": "1,49 €/ 1kg",
    "fs": "2026-11-16",
@@ -2096,7 +2096,7 @@
    "kind": "redna",
    "url": "https://mercatoronline.si/izdelek/20151118/goveje-mleto-meso-mercator-420-g",
    "img": "https://mercatoronline.si/img/cache/products/4169/product_small_image/00779386.jpg",
-   "checkedAt": "2026-12-11T06:34:49.607Z",
+   "checkedAt": "2026-12-12T06:25:48.221Z",
    "matchConfidence": "medium",
    "unitText": "10,69 €/ 1kg",
    "fs": "2026-11-16",
@@ -2121,7 +2121,7 @@
    "kind": "redna",
    "url": "https://mercatoronline.si/izdelek/17237806/mlado-goveje-mleto-meso-mercator-cena-za-kg",
    "img": "https://mercatoronline.si/img/cache/products/8761/product_small_image/00492443.jpg",
-   "checkedAt": "2026-12-11T06:34:49.607Z",
+   "checkedAt": "2026-12-12T06:25:48.221Z",
    "matchConfidence": "medium",
    "unitText": "14,99 €/ 1kg",
    "fs": "2026-11-16",
@@ -2217,7 +2217,7 @@
    "kind": "redna",
    "url": "https://mercatoronline.si/izdelek/17129997/svinjsko-mleto-meso-mercator-cena-za-kg",
    "img": "https://mercatoronline.si/img/cache/products/8761/product_small_image/00372744.jpg",
-   "checkedAt": "2026-11-18T06:33:24.818Z",
+   "checkedAt": "2026-12-12T06:25:48.221Z",
    "matchConfidence": "medium",
    "unitText": "7,99 €/ 1kg",
    "fs": "2026-11-16",
@@ -2398,7 +2398,7 @@
    "kind": "redna",
    "url": "https://mercatoronline.si/izdelek/19400538/drobni-polnozrnati-ovseni-kosmici-rise-amp-smile-500-g",
    "img": "https://mercatoronline.si/img/cache/products/10365/product_small_image/00506077.jpg",
-   "checkedAt": "2026-12-11T06:34:49.607Z",
+   "checkedAt": "2026-12-12T06:25:48.221Z",
    "matchConfidence": "medium",
    "unitText": "1,58 €/ 1kg",
    "fs": "2026-11-16",
@@ -2423,7 +2423,7 @@
    "kind": "redna",
    "url": "https://mercatoronline.si/izdelek/19400549/veliki-polnozrnati-ovseni-kosmici-rise-amp-smile-500-g",
    "img": "https://mercatoronline.si/img/cache/products/10365/product_small_image/00506078.jpg",
-   "checkedAt": "2026-12-11T06:34:49.607Z",
+   "checkedAt": "2026-12-12T06:25:48.221Z",
    "matchConfidence": "medium",
    "unitText": "1,58 €/ 1kg",
    "fs": "2026-11-16",
@@ -2448,7 +2448,7 @@
    "kind": "redna",
    "url": "https://mercatoronline.si/izdelek/18910465/ovseni-kosmici-numbers-are-good-500-g",
    "img": "https://mercatoronline.si/img/cache/products/10708/product_small_image/00518460.jpg",
-   "checkedAt": "2026-12-11T06:34:49.607Z",
+   "checkedAt": "2026-12-12T06:25:48.221Z",
    "matchConfidence": "medium",
    "unitText": "2,98 €/ 1kg",
    "fs": "2026-11-16",
@@ -2473,7 +2473,7 @@
    "kind": "redna",
    "url": "https://mercatoronline.si/izdelek/19141757/ovseni-kosmici-bio-zone-500-g",
    "img": "https://mercatoronline.si/img/cache//markers/discount_marker_small/oznacevalec_80x_px23.png",
-   "checkedAt": "2026-12-11T06:34:49.607Z",
+   "checkedAt": "2026-12-12T06:25:48.221Z",
    "matchConfidence": "medium",
    "unitText": "3,18 €/ 1kg",
    "fs": "2026-11-16",
@@ -2498,7 +2498,7 @@
    "kind": "redna",
    "url": "https://mercatoronline.si/izdelek/19141801/drobni-ovseni-kosmici-bio-zone-500-g",
    "img": "https://mercatoronline.si/img/cache//markers/discount_marker_small/oznacevalec_80x_px23.png",
-   "checkedAt": "2026-12-11T06:34:49.607Z",
+   "checkedAt": "2026-12-12T06:25:48.221Z",
    "matchConfidence": "medium",
    "unitText": "3,38 €/ 1kg",
    "fs": "2026-11-16",
@@ -2523,7 +2523,7 @@
    "kind": "redna",
    "url": "https://mercatoronline.si/izdelek/221435/brokoli-natureta-zamrznjeno-450-g",
    "img": "https://mercatoronline.si/img/cache/products/4574/product_small_image/00080110.jpg",
-   "checkedAt": "2026-12-11T06:34:49.607Z",
+   "checkedAt": "2026-12-12T06:25:48.221Z",
    "matchConfidence": "medium",
    "unitText": "6,64 €/ 1kg",
    "fs": "2026-11-16",
@@ -2548,7 +2548,7 @@
    "kind": "redna",
    "url": "https://mercatoronline.si/izdelek/20175440/trajno-polposneto-alpsko-mleko-s-kalcijem-1-5-m-m-ljubljanske-mlekarne-1-l",
    "img": "https://mercatoronline.si/img/cache//markers/discount_marker_small/oznacevalec_80x_px24.png",
-   "checkedAt": "2026-12-11T06:34:49.607Z",
+   "checkedAt": "2026-12-12T06:25:48.221Z",
    "matchConfidence": "medium",
    "unitText": "1,69 €/ 1l",
    "fs": "2026-11-16",
@@ -2598,7 +2598,7 @@
    "kind": "redna",
    "url": "https://mercatoronline.si/izdelek/19965711/maline-zamrznjene-garden-good-400-g",
    "img": "https://mercatoronline.si/img/cache/products/10000/product_small_image/00107531.jpg",
-   "checkedAt": "2026-12-11T06:34:49.607Z",
+   "checkedAt": "2026-12-12T06:25:48.221Z",
    "matchConfidence": "medium",
    "unitText": "9,97 €/ 1kg",
    "fs": "2026-11-16",
@@ -2623,7 +2623,7 @@
    "kind": "redna",
    "url": "https://mercatoronline.si/izdelek/543075/maline-natureta-zamrznjeno-450-g",
    "img": "https://mercatoronline.si/img/cache/products/4574/product_small_image/00279621.jpg",
-   "checkedAt": "2026-12-11T06:34:49.607Z",
+   "checkedAt": "2026-12-12T06:25:48.221Z",
    "matchConfidence": "medium",
    "unitText": "19,98 €/ 1kg",
    "fs": "2026-11-16",
@@ -2673,7 +2673,7 @@
    "kind": "redna",
    "url": "https://mercatoronline.si/izdelek/1524671/maline-pakirano-125-g",
    "img": "https://mercatoronline.si/img/cache/products/5636/product_small_image/00312403.jpg",
-   "checkedAt": "2026-12-11T06:34:49.607Z",
+   "checkedAt": "2026-12-12T06:25:48.221Z",
    "matchConfidence": "medium",
    "unitText": "23,92 €/ 1kg",
    "fs": "2026-11-16",
@@ -2731,7 +2731,7 @@
    "kind": "redna",
    "url": "https://mercatoronline.si/izdelek/513535/zacimbna-mesanica-provansalskih-zacimb-v-mlincku-kotanyi-33-g",
    "img": "https://mercatoronline.si/img/cache/products/4576/product_small_image/00259240.jpg",
-   "checkedAt": "2026-12-11T06:34:49.607Z",
+   "checkedAt": "2026-12-12T06:25:48.221Z",
    "matchConfidence": "medium",
    "unitText": "99,70 €/ 1kg",
    "fs": "2026-11-16",
@@ -2756,7 +2756,7 @@
    "kind": "redna",
    "url": "https://mercatoronline.si/izdelek/17748151/curry-maestro-40-g",
    "img": "https://mercatoronline.si/img/cache/products/4575/product_small_image/00205370.jpg",
-   "checkedAt": "2026-12-11T06:34:49.607Z",
+   "checkedAt": "2026-12-12T06:25:48.221Z",
    "matchConfidence": "medium",
    "unitText": "34,75 €/ 1kg",
    "fs": "2026-11-16",
@@ -2781,7 +2781,7 @@
    "kind": "redna",
    "url": "https://mercatoronline.si/izdelek/4675730/mleti-curry-kotanyi-50-g",
    "img": "https://mercatoronline.si/img/cache/products/4576/product_small_image/00081454.jpg",
-   "checkedAt": "2026-12-11T06:34:49.607Z",
+   "checkedAt": "2026-12-12T06:25:48.221Z",
    "matchConfidence": "medium",
    "unitText": "35,80 €/ 1kg",
    "fs": "2026-11-16",
@@ -2806,7 +2806,7 @@
    "kind": "redna",
    "url": "https://mercatoronline.si/izdelek/17512611/fino-mleta-morska-sol-mercator-1-kg",
    "img": "https://mercatoronline.si/img/cache/products/4169/product_small_image/00063843.jpg",
-   "checkedAt": "2026-12-11T06:34:49.607Z",
+   "checkedAt": "2026-12-12T06:25:48.221Z",
    "matchConfidence": "medium",
    "imgSource": "trgovina",
    "unitText": "0,49 €/ 1kg",
@@ -2831,7 +2831,7 @@
    "kind": "redna",
    "url": "https://mercatoronline.si/izdelek/266055/jodirana-fino-mleta-morska-sol-droga-1-kg",
    "img": "https://mercatoronline.si/img/cache/products/4778/product_small_image/00115429.jpg",
-   "checkedAt": "2026-12-11T06:34:49.607Z",
+   "checkedAt": "2026-12-12T06:25:48.221Z",
    "matchConfidence": "medium",
    "imgSource": "trgovina",
    "unitText": "0,53 €/ 1kg",
@@ -2933,7 +2933,7 @@
    "kind": "akcija",
    "url": "https://mercatoronline.si/izdelek/17748327/kajenski-poper-maestro-38-g",
    "img": "https://mercatoronline.si/img/cache/products/4575/product_small_image/00205426.jpg",
-   "checkedAt": "2026-12-11T06:34:49.607Z",
+   "checkedAt": "2026-12-12T06:25:48.221Z",
    "matchConfidence": "medium",
    "unitText": "49,74 €/ 1kg",
    "fs": "2026-11-16",
@@ -2958,7 +2958,7 @@
    "kind": "redna",
    "url": "https://mercatoronline.si/izdelek/155503/mleti-kajenski-poper-kotanyi-38-g",
    "img": "https://mercatoronline.si/img/cache/products/4576/product_small_image/00047308.jpg",
-   "checkedAt": "2026-12-11T06:34:49.607Z",
+   "checkedAt": "2026-12-12T06:25:48.221Z",
    "matchConfidence": "medium",
    "unitText": "52,37 €/ 1kg",
    "fs": "2026-11-16",
@@ -2983,7 +2983,7 @@
    "kind": "redna",
    "url": "https://mercatoronline.si/izdelek/17130756/bio-pekoci-cili-in-kajenski-poper-sonnentor-40-g",
    "img": "https://mercatoronline.si/img/cache//markers/discount_marker_small/oznacevalec_80x_px23.png",
-   "checkedAt": "2026-12-11T06:34:49.607Z",
+   "checkedAt": "2026-12-12T06:25:48.221Z",
    "matchConfidence": "medium",
    "unitText": "104,75 €/ 1kg",
    "fs": "2026-11-16",
@@ -3008,7 +3008,7 @@
    "kind": "redna",
    "url": "https://mercatoronline.si/izdelek/18973021/jajca-mladih-kokosi-m-iz-hlevske-reje-mercator-10-1",
    "img": "https://mercatoronline.si/img/cache/products/4169/product_small_image/00611045.jpg",
-   "checkedAt": "2026-12-11T06:34:49.607Z",
+   "checkedAt": "2026-12-12T06:25:48.221Z",
    "matchConfidence": "medium",
    "unitText": "0,22 €/ kos",
    "fs": "2026-11-16",
@@ -3033,7 +3033,7 @@
    "kind": "redna",
    "url": "https://mercatoronline.si/izdelek/17026888/jajca-m-iz-hlevske-reje-mercator-10-1",
    "img": "https://mercatoronline.si/img/cache/products/4169/product_small_image/00306872.jpg",
-   "checkedAt": "2026-12-11T06:34:49.607Z",
+   "checkedAt": "2026-12-12T06:25:48.221Z",
    "matchConfidence": "medium",
    "unitText": "0,23 €/ kos",
    "fs": "2026-11-16",
@@ -3058,7 +3058,7 @@
    "kind": "redna",
    "url": "https://mercatoronline.si/izdelek/17961253/jajca-l-iz-hlevske-reje-mercator-10-1",
    "img": "https://mercatoronline.si/img/cache/products/4169/product_small_image/00396221.jpg",
-   "checkedAt": "2026-12-11T06:34:49.607Z",
+   "checkedAt": "2026-12-12T06:25:48.221Z",
    "matchConfidence": "medium",
    "unitText": "0,26 €/ kos",
    "fs": "2026-11-16",
@@ -3288,7 +3288,7 @@
    "kind": "redna",
    "url": "https://online.spar.si/p/bio-ovseni-kosmici-boom-box-500g-633359",
    "img": "https://cdn1.interspar.at/cachableservlets/articleImage.dam/si/633359/mb_sub.jpg",
-   "checkedAt": "2026-12-11T06:34:49.607Z",
+   "checkedAt": "2026-12-12T06:25:48.221Z",
    "matchConfidence": "medium",
    "fs": "2026-11-17",
    "h": [
@@ -3313,7 +3313,7 @@
    "kind": "redna",
    "url": "https://online.spar.si/p/kosmici-ovseni-bio-natura-500g-227706",
    "img": "https://cdn1.interspar.at/cachableservlets/articleImage.dam/si/227706/mb_sub.jpg",
-   "checkedAt": "2026-12-11T06:34:49.607Z",
+   "checkedAt": "2026-12-12T06:25:48.221Z",
    "matchConfidence": "medium",
    "fs": "2026-11-17",
    "h": [
@@ -3362,7 +3362,7 @@
    "promoPrice": 3.49,
    "kind": "akcija",
    "url": "https://www.tus.si/izdelki/jajca-razlicnih-velikosti-15-1/",
-   "checkedAt": "2026-12-11T06:34:49.607Z",
+   "checkedAt": "2026-12-12T06:25:48.221Z",
    "matchConfidence": "medium",
    "fs": "2026-11-17",
    "h": [
@@ -3383,7 +3383,7 @@
    "price": 3.64,
    "kind": "akcija",
    "url": "https://www.tus.si/izdelki/jajca-za-peko-jata-12-1/",
-   "checkedAt": "2026-12-11T06:34:49.607Z",
+   "checkedAt": "2026-12-12T06:25:48.221Z",
    "matchConfidence": "medium",
    "fs": "2026-11-17",
    "h": [
@@ -3584,7 +3584,7 @@
    "kind": "redna",
    "url": "https://mercatoronline.si/izdelek/1056427/kakavove-napolitanke-maxi-frondi-250-g",
    "img": "https://mercatoronline.si/img/cache/products/5574/product_small_image/00616854.jpg",
-   "checkedAt": "2026-12-11T06:34:49.607Z",
+   "checkedAt": "2026-12-12T06:25:48.221Z",
    "matchConfidence": "medium",
    "fs": "2026-11-17",
    "h": [
@@ -3610,7 +3610,7 @@
    "kind": "redna",
    "url": "https://mercatoronline.si/izdelek/36607/kakav-benquick-800-g",
    "img": "https://mercatoronline.si/img/cache/products/4792/product_small_image/00003854.jpg",
-   "checkedAt": "2026-12-11T06:34:49.607Z",
+   "checkedAt": "2026-12-12T06:25:48.221Z",
    "matchConfidence": "medium",
    "fs": "2026-11-17",
    "h": [
@@ -3635,7 +3635,7 @@
    "kind": "redna",
    "url": "https://mercatoronline.si/izdelek/83495/kakav-benquick-400-g",
    "img": "https://mercatoronline.si/img/cache/products/4792/product_small_image/00021792.jpg",
-   "checkedAt": "2026-12-11T06:34:49.607Z",
+   "checkedAt": "2026-12-12T06:25:48.221Z",
    "matchConfidence": "medium",
    "fs": "2026-11-17",
    "h": [
@@ -3661,7 +3661,7 @@
    "kind": "redna",
    "url": "https://mercatoronline.si/izdelek/17294245/gel-za-prhanje-x-sensitive-2v1-man-max-300-ml",
    "img": "https://mercatoronline.si/img/cache/products/7527/product_small_image/00553269.jpg",
-   "checkedAt": "2026-12-11T06:34:49.607Z",
+   "checkedAt": "2026-12-12T06:25:48.221Z",
    "matchConfidence": "medium",
    "fs": "2026-11-17",
    "h": [
@@ -3686,7 +3686,7 @@
    "kind": "redna",
    "url": "https://mercatoronline.si/izdelek/17294234/gel-za-prhanje-x-fresh-2v1-man-max-300-ml",
    "img": "https://mercatoronline.si/img/markers/discounts/vec_kosov_kupon_small.png",
-   "checkedAt": "2026-12-11T06:34:49.607Z",
+   "checkedAt": "2026-12-12T06:25:48.221Z",
    "matchConfidence": "medium",
    "fs": "2026-11-17",
    "h": [
@@ -3711,7 +3711,7 @@
    "kind": "redna",
    "url": "https://mercatoronline.si/izdelek/19779589/gel-za-prhanje-inlove-orchid-amp-cashmere-olea-300-ml",
    "img": "https://mercatoronline.si/img/cache/products/6296/product_small_image/00443802.jpg",
-   "checkedAt": "2026-12-11T06:34:49.607Z",
+   "checkedAt": "2026-12-12T06:25:48.221Z",
    "matchConfidence": "medium",
    "fs": "2026-11-17",
    "h": [
@@ -3736,7 +3736,7 @@
    "kind": "redna",
    "url": "https://mercatoronline.si/izdelek/19779567/gel-za-prhanje-enjoy-coco-amp-vanilla-olea-300-ml",
    "img": "https://mercatoronline.si/img/cache/products/6296/product_small_image/00443789.jpg",
-   "checkedAt": "2026-12-11T06:34:49.607Z",
+   "checkedAt": "2026-12-12T06:25:48.221Z",
    "matchConfidence": "medium",
    "fs": "2026-11-17",
    "h": [
@@ -3786,7 +3786,7 @@
    "kind": "redna",
    "url": "https://mercatoronline.si/izdelek/17904850/trajno-mleko-1-5-m-m-mila-1-l",
    "img": "https://mercatoronline.si/img/cache/products/7309/product_small_image/00345112.jpg",
-   "checkedAt": "2026-12-11T06:34:49.607Z",
+   "checkedAt": "2026-12-12T06:25:48.221Z",
    "matchConfidence": "medium",
    "fs": "2026-11-17",
    "h": [
@@ -3811,7 +3811,7 @@
    "kind": "redna",
    "url": "https://mercatoronline.si/izdelek/19589689/trajno-mleko-1-5-m-m-mercator-1-l",
    "img": "https://mercatoronline.si/img/cache/products/4169/product_small_image/00023957.jpg",
-   "checkedAt": "2026-12-11T06:34:49.607Z",
+   "checkedAt": "2026-12-12T06:25:48.221Z",
    "matchConfidence": "medium",
    "fs": "2026-11-17",
    "h": [
@@ -3837,7 +3837,7 @@
    "kind": "redna",
    "url": "https://mercatoronline.si/izdelek/270419/trajno-pol-posneto-mleko-lejko-1-5-m-m-pomurske-mlekarne-1-l",
    "img": "https://mercatoronline.si/img/cache//markers/discount_marker_small/oznacevalec_80x_px24.png",
-   "checkedAt": "2026-12-11T06:34:49.607Z",
+   "checkedAt": "2026-12-12T06:25:48.221Z",
    "matchConfidence": "medium",
    "fs": "2026-11-17",
    "h": [
@@ -3862,7 +3862,7 @@
    "kind": "redna",
    "url": "https://mercatoronline.si/izdelek/16857197/trajno-pol-posneto-alpsko-mleko-1-5-m-m-ljubljanske-mlekarne-6-x-1-l",
    "img": "https://mercatoronline.si/img/cache//markers/discount_marker_small/oznacevalec_80x_px24.png",
-   "checkedAt": "2026-12-11T06:34:49.607Z",
+   "checkedAt": "2026-12-12T06:25:48.221Z",
    "matchConfidence": "medium",
    "fs": "2026-11-17",
    "h": [
@@ -3887,7 +3887,7 @@
    "kind": "redna",
    "url": "https://mercatoronline.si/izdelek/19989960/tortilja-tortilla-mexicana-protein-370-g",
    "img": "https://mercatoronline.si/img/cache/products/10947/product_small_image/00157153.jpg",
-   "checkedAt": "2026-12-11T06:34:49.607Z",
+   "checkedAt": "2026-12-12T06:25:48.221Z",
    "matchConfidence": "medium",
    "fs": "2026-11-17",
    "h": [
@@ -3912,7 +3912,7 @@
    "kind": "redna",
    "url": "https://mercatoronline.si/izdelek/5066176/malinov-puding-dolcela-40-g",
    "img": "https://mercatoronline.si/img/cache/products/4593/product_small_image/00002796.jpg",
-   "checkedAt": "2026-12-11T06:34:49.607Z",
+   "checkedAt": "2026-12-12T06:25:48.221Z",
    "matchConfidence": "medium",
    "fs": "2026-11-17",
    "h": [
@@ -3937,7 +3937,7 @@
    "kind": "redna",
    "url": "https://mercatoronline.si/izdelek/1395651/sampon-za-lase-kopriva-cvet-1-l",
    "img": "https://mercatoronline.si/img/cache/products/4382/product_small_image/00811326.jpg",
-   "checkedAt": "2026-12-11T06:34:49.607Z",
+   "checkedAt": "2026-12-12T06:25:48.221Z",
    "matchConfidence": "medium",
    "fs": "2026-11-17",
    "h": [
@@ -3962,7 +3962,7 @@
    "kind": "redna",
    "url": "https://mercatoronline.si/izdelek/1135495/sampon-za-lase-breza-cvet-1-l",
    "img": "https://mercatoronline.si/img/cache/products/4382/product_small_image/00660455.jpg",
-   "checkedAt": "2026-12-11T06:34:49.607Z",
+   "checkedAt": "2026-12-12T06:25:48.221Z",
    "matchConfidence": "medium",
    "fs": "2026-11-17",
    "h": [
@@ -4015,7 +4015,7 @@
    "kind": "redna",
    "url": "https://mercatoronline.si/izdelek/5322739/sampon-za-lase-in-telo-afrodita-kokos-1-l",
    "img": "https://mercatoronline.si/img/cache/products/4537/product_small_image/00288042.jpg",
-   "checkedAt": "2026-12-11T06:34:49.607Z",
+   "checkedAt": "2026-12-12T06:25:48.221Z",
    "matchConfidence": "medium",
    "fs": "2026-11-17",
    "h": [
@@ -4070,7 +4070,7 @@
    "kind": "akcija",
    "url": "https://mercatoronline.si/izdelek/17938913/file-tuna-v-naravnem-soku-santa-catarina-250-g",
    "img": "https://mercatoronline.si/img/cache/products/5856/product_small_image/00374621.jpg",
-   "checkedAt": "2026-12-11T06:34:49.607Z",
+   "checkedAt": "2026-12-12T06:25:48.221Z",
    "matchConfidence": "medium",
    "fs": "2026-11-17",
    "h": [
@@ -4095,7 +4095,7 @@
    "kind": "redna",
    "url": "https://mercatoronline.si/izdelek/18092082/tunina-v-lastnem-soku-rio-mare-natura-3-x-56-g",
    "img": "https://mercatoronline.si/img/cache/products/4706/product_small_image/00521737.jpg",
-   "checkedAt": "2026-12-11T06:34:49.607Z",
+   "checkedAt": "2026-12-12T06:25:48.221Z",
    "matchConfidence": "medium",
    "fs": "2026-11-17",
    "h": [
@@ -4145,7 +4145,7 @@
    "kind": "redna",
    "url": "https://mercatoronline.si/izdelek/17091412/univerzalno-cistilo-limona-dax-750-ml",
    "img": "https://mercatoronline.si/img/cache/products/7190/product_small_image/00352210.jpg",
-   "checkedAt": "2026-12-11T06:34:49.607Z",
+   "checkedAt": "2026-12-12T06:25:48.221Z",
    "matchConfidence": "medium",
    "fs": "2026-11-17",
    "h": [
@@ -4172,7 +4172,7 @@
    "kind": "akcija",
    "url": "https://mercatoronline.si/izdelek/17909251/univerzalno-cistilo-linen-breeze-stelex-1-l",
    "img": "https://mercatoronline.si/img/cache/products/4918/product_small_image/00348298.jpg",
-   "checkedAt": "2026-12-11T06:34:49.607Z",
+   "checkedAt": "2026-12-12T06:25:48.221Z",
    "matchConfidence": "medium",
    "fs": "2026-11-17",
    "h": [
@@ -4199,7 +4199,7 @@
    "kind": "akcija",
    "url": "https://mercatoronline.si/izdelek/17909273/univerzalno-cistilo-spring-flower-stelex-1-l",
    "img": "https://mercatoronline.si/img/cache/products/4918/product_small_image/00348303.jpg",
-   "checkedAt": "2026-12-11T06:34:49.607Z",
+   "checkedAt": "2026-12-12T06:25:48.221Z",
    "matchConfidence": "medium",
    "fs": "2026-11-17",
    "h": [
@@ -4226,7 +4226,7 @@
    "kind": "akcija",
    "url": "https://mercatoronline.si/izdelek/17909262/univerzalno-cistilo-hibiscus-flower-stelex-1-l",
    "img": "https://mercatoronline.si/img/cache/products/4918/product_small_image/00348299.jpg",
-   "checkedAt": "2026-12-11T06:34:49.607Z",
+   "checkedAt": "2026-12-12T06:25:48.221Z",
    "matchConfidence": "medium",
    "fs": "2026-11-17",
    "h": [
@@ -4251,7 +4251,7 @@
    "kind": "redna",
    "url": "https://mercatoronline.si/izdelek/12789636/univerzalno-cistilo-frosch-ph-nevtralno-1000-ml",
    "img": "https://mercatoronline.si/img/cache/products/5603/product_small_image/00510672.jpg",
-   "checkedAt": "2026-12-11T06:34:49.607Z",
+   "checkedAt": "2026-12-12T06:25:48.221Z",
    "matchConfidence": "medium",
    "fs": "2026-11-17",
    "h": [
@@ -4278,7 +4278,7 @@
    "kind": "akcija",
    "url": "https://mercatoronline.si/izdelek/20141820/toaletni-papir-daisy-3-slojni-10-1",
    "img": "https://mercatoronline.si/img/cache/products/5914/product_small_image/00746664.jpg",
-   "checkedAt": "2026-12-11T06:34:49.607Z",
+   "checkedAt": "2026-12-12T06:25:48.221Z",
    "matchConfidence": "medium",
    "fs": "2026-11-17",
    "h": [
@@ -4303,7 +4303,7 @@
    "kind": "redna",
    "url": "https://mercatoronline.si/izdelek/20161302/toaletni-papir-pure-amp-strong-violeta-3-slojni-24-1",
    "img": "https://mercatoronline.si/img/cache//markers/discount_marker_small/oznacevalec_80x_px25.png",
-   "checkedAt": "2026-12-11T06:34:49.607Z",
+   "checkedAt": "2026-12-12T06:25:48.221Z",
    "matchConfidence": "medium",
    "fs": "2026-11-17",
    "h": [
@@ -4330,7 +4330,7 @@
    "kind": "akcija",
    "url": "https://mercatoronline.si/izdelek/20141930/toaletni-papir-soft-amp-stron-natur-3-slojni-16-1",
    "img": "https://mercatoronline.si/img/cache/products/7268/product_small_image/00747289.jpg",
-   "checkedAt": "2026-12-11T06:34:49.607Z",
+   "checkedAt": "2026-12-12T06:25:48.221Z",
    "matchConfidence": "medium",
    "fs": "2026-11-17",
    "h": [
@@ -4355,7 +4355,7 @@
    "kind": "redna",
    "url": "https://mercatoronline.si/izdelek/20161278/toaletni-papir-paloma-3-slojni-24-1",
    "img": "https://mercatoronline.si/img/cache/products/4441/product_small_image/00828979.jpg",
-   "checkedAt": "2026-12-11T06:34:49.607Z",
+   "checkedAt": "2026-12-12T06:25:48.221Z",
    "matchConfidence": "medium",
    "fs": "2026-11-17",
    "h": [
@@ -4439,7 +4439,7 @@
    "kind": "redna",
    "url": "https://mercatoronline.si/izdelek/17180467/papirnate-brisace-natur-amore-3-slojne-2-roli",
    "img": "https://mercatoronline.si/img/cache/products/7268/product_small_image/00424899.jpg",
-   "checkedAt": "2026-12-11T06:34:49.607Z",
+   "checkedAt": "2026-12-12T06:25:48.221Z",
    "matchConfidence": "medium",
    "fs": "2026-11-17",
    "h": [
@@ -4464,7 +4464,7 @@
    "kind": "redna",
    "url": "https://mercatoronline.si/izdelek/20141875/papirnate-brisace-clever-cut-natur-2-slojne-2-1",
    "img": "https://mercatoronline.si/img/cache/products/7268/product_small_image/00746975.jpg",
-   "checkedAt": "2026-12-11T06:34:49.607Z",
+   "checkedAt": "2026-12-12T06:25:48.221Z",
    "matchConfidence": "medium",
    "fs": "2026-11-17",
    "h": [
@@ -4491,7 +4491,7 @@
    "kind": "akcija",
    "url": "https://mercatoronline.si/izdelek/16187516/papirnate-brisace-lemon-xxl-violeta-2-kosa",
    "img": "https://mercatoronline.si/img/cache/products/5262/product_small_image/00726272.jpg",
-   "checkedAt": "2026-12-11T06:34:49.607Z",
+   "checkedAt": "2026-12-12T06:25:48.221Z",
    "matchConfidence": "medium",
    "fs": "2026-11-17",
    "h": [
@@ -4516,7 +4516,7 @@
    "kind": "redna",
    "url": "https://mercatoronline.si/izdelek/20156963/papirnate-brisace-premium-natur-3-slojne-3-1",
    "img": "https://mercatoronline.si/img/cache/products/7268/product_small_image/00796192.jpg",
-   "checkedAt": "2026-12-11T06:34:49.607Z",
+   "checkedAt": "2026-12-12T06:25:48.221Z",
    "matchConfidence": "medium",
    "fs": "2026-11-17",
    "h": [
@@ -4541,7 +4541,7 @@
    "kind": "redna",
    "url": "https://mercatoronline.si/izdelek/16855933/tekoce-milo-med-in-mleko-daisy-500-ml",
    "img": "https://mercatoronline.si/img/cache/products/5914/product_small_image/00789928.jpg",
-   "checkedAt": "2026-12-11T06:34:49.607Z",
+   "checkedAt": "2026-12-12T06:25:48.221Z",
    "matchConfidence": "medium",
    "fs": "2026-11-17",
    "h": [
@@ -4566,7 +4566,7 @@
    "kind": "redna",
    "url": "https://mercatoronline.si/izdelek/16855945/tekoce-milo-med-in-kokos-daisy-500-ml",
    "img": "https://mercatoronline.si/img/cache/products/5914/product_small_image/00789929.jpg",
-   "checkedAt": "2026-12-11T06:34:49.607Z",
+   "checkedAt": "2026-12-12T06:25:48.221Z",
    "matchConfidence": "medium",
    "fs": "2026-11-17",
    "h": [
@@ -4591,7 +4591,7 @@
    "kind": "redna",
    "url": "https://mercatoronline.si/izdelek/17287069/tekoce-milo-almond-amp-shea-butter-olea-500-ml",
    "img": "https://mercatoronline.si/img/cache/products/6296/product_small_image/00545704.jpg",
-   "checkedAt": "2026-12-11T06:34:49.607Z",
+   "checkedAt": "2026-12-12T06:25:48.221Z",
    "matchConfidence": "medium",
    "fs": "2026-11-17",
    "h": [
@@ -4616,7 +4616,7 @@
    "kind": "redna",
    "url": "https://mercatoronline.si/izdelek/17287080/tekoce-milo-aloe-vera-amp-yoghurt-olea-500-ml",
    "img": "https://mercatoronline.si/img/cache/products/6296/product_small_image/00545705.jpg",
-   "checkedAt": "2026-12-11T06:34:49.607Z",
+   "checkedAt": "2026-12-12T06:25:48.221Z",
    "matchConfidence": "medium",
    "fs": "2026-11-17",
    "h": [
@@ -4641,7 +4641,7 @@
    "kind": "redna",
    "url": "https://mercatoronline.si/izdelek/17287102/tekoce-milo-coco-amp-vanilla-olea-500-ml",
    "img": "https://mercatoronline.si/img/cache/products/6296/product_small_image/00545711.jpg",
-   "checkedAt": "2026-12-11T06:34:49.607Z",
+   "checkedAt": "2026-12-12T06:25:48.221Z",
    "matchConfidence": "medium",
    "fs": "2026-11-17",
    "h": [
@@ -4666,7 +4666,7 @@
    "kind": "redna",
    "url": "https://mercatoronline.si/izdelek/20148161/zobna-pasta-total-original-colgate-100ml-1-1-gratis",
    "img": "https://mercatoronline.si/img/cache/products/4377/product_small_image/00771145.jpg",
-   "checkedAt": "2026-12-11T06:34:49.607Z",
+   "checkedAt": "2026-12-12T06:25:48.221Z",
    "matchConfidence": "medium",
    "fs": "2026-11-17",
    "h": [
@@ -4803,7 +4803,7 @@
    "kind": "redna",
    "url": "https://mercatoronline.si/izdelek/19902323/vrecka-za-smeti-dax-60-l-18-1",
    "img": "https://mercatoronline.si/img/cache/products/7190/product_small_image/00830067.jpg",
-   "checkedAt": "2026-12-11T06:34:49.607Z",
+   "checkedAt": "2026-12-12T06:25:48.221Z",
    "matchConfidence": "medium",
    "fs": "2026-11-17",
    "h": [
@@ -4832,7 +4832,7 @@
    "kind": "redna",
    "url": "https://mercatoronline.si/izdelek/19902345/vrecka-za-smeti-dax-45-l-20-1",
    "img": "https://mercatoronline.si/img/cache/products/7190/product_small_image/00830082.jpg",
-   "checkedAt": "2026-12-11T06:34:49.607Z",
+   "checkedAt": "2026-12-12T06:25:48.221Z",
    "matchConfidence": "medium",
    "fs": "2026-11-17",
    "h": [
@@ -4909,7 +4909,7 @@
    "kind": "redna",
    "url": "https://mercatoronline.si/izdelek/19970036/vrecke-za-smeti-fino-35-l-15-1",
    "img": "https://mercatoronline.si/img/cache/products/10382/product_small_image/00113232.jpg",
-   "checkedAt": "2026-12-11T06:34:49.607Z",
+   "checkedAt": "2026-12-12T06:25:48.221Z",
    "matchConfidence": "medium",
    "fs": "2026-11-17",
    "h": [
@@ -4933,7 +4933,7 @@
    "kind": "redna",
    "url": "https://mercatoronline.si/izdelek/1270887/papir-za-peko-v-listih-alufix-38-x-42-cm-20-kosov",
    "img": "https://mercatoronline.si/img/cache//markers/discount_marker_small/oznacevalec_80x_px16.png",
-   "checkedAt": "2026-12-11T06:34:49.607Z",
+   "checkedAt": "2026-12-12T06:25:48.221Z",
    "matchConfidence": "medium",
    "fs": "2026-11-17",
    "h": [
@@ -4982,7 +4982,7 @@
    "kind": "redna",
    "url": "https://mercatoronline.si/izdelek/19362360/baterijski-vlozki-optimum-duracell-aa-4-1",
    "img": "https://mercatoronline.si/img/cache/products/4509/product_small_image/00411300.jpg",
-   "checkedAt": "2026-12-11T06:34:49.607Z",
+   "checkedAt": "2026-12-12T06:25:48.221Z",
    "matchConfidence": "medium",
    "fs": "2026-11-17",
    "h": [
@@ -5007,7 +5007,7 @@
    "kind": "redna",
    "url": "https://online.spar.si/p/tekoce-milo-mandelj-in-vanilija-silky-touch-1l-409308",
    "img": "https://cdn1.interspar.at/cachableservlets/articleImage.dam/si/409308/mb_sub.jpg",
-   "checkedAt": "2026-12-11T06:34:49.607Z",
+   "checkedAt": "2026-12-12T06:25:48.221Z",
    "matchConfidence": "medium",
    "fs": "2026-11-17",
    "h": [
@@ -5032,7 +5032,7 @@
    "kind": "redna",
    "url": "https://online.spar.si/p/tekoce-milo-mosus-in-gozdni-sadezi-silky-touch-1l-377454",
    "img": "https://cdn1.interspar.at/cachableservlets/articleImage.dam/si/377454/mb_sub.jpg",
-   "checkedAt": "2026-12-11T06:34:49.607Z",
+   "checkedAt": "2026-12-12T06:25:48.221Z",
    "matchConfidence": "medium",
    "fs": "2026-11-17",
    "h": [
@@ -5057,7 +5057,7 @@
    "kind": "redna",
    "url": "https://online.spar.si/p/kremno-tekoce-milo-z-mlekom-in-medom-beauty-kiss-500ml-564641",
    "img": "https://cdn1.interspar.at/cachableservlets/articleImage.dam/si/564641/mb_sub.jpg",
-   "checkedAt": "2026-12-11T06:34:49.607Z",
+   "checkedAt": "2026-12-12T06:25:48.221Z",
    "matchConfidence": "medium",
    "fs": "2026-11-17",
    "h": [
@@ -5082,7 +5082,7 @@
    "kind": "redna",
    "url": "https://online.spar.si/p/tekoce-milo-silky-touch-500ml-409304",
    "img": "https://cdn1.interspar.at/cachableservlets/articleImage.dam/si/409304/mb_sub.jpg",
-   "checkedAt": "2026-12-11T06:34:49.607Z",
+   "checkedAt": "2026-12-12T06:25:48.221Z",
    "matchConfidence": "medium",
    "fs": "2026-11-17",
    "h": [
@@ -5107,7 +5107,7 @@
    "kind": "redna",
    "url": "https://online.spar.si/p/kakav-nesquik-400g-309660",
    "img": "https://cdn1.interspar.at/cachableservlets/articleImage.dam/si/309660/mb_sub.jpg",
-   "checkedAt": "2026-12-11T06:34:49.607Z",
+   "checkedAt": "2026-12-12T06:25:48.221Z",
    "matchConfidence": "medium",
    "fs": "2026-11-17",
    "h": [
@@ -5135,7 +5135,7 @@
    "kind": "akcija",
    "url": "https://online.spar.si/p/kakav-nesquik-490-g-515378",
    "img": "https://cdn1.interspar.at/cachableservlets/articleImage.dam/si/515378/mb_sub.jpg",
-   "checkedAt": "2026-12-11T06:34:49.607Z",
+   "checkedAt": "2026-12-12T06:25:48.221Z",
    "matchConfidence": "medium",
    "fs": "2026-11-17",
    "h": [
@@ -5164,7 +5164,7 @@
    "kind": "redna",
    "url": "https://online.spar.si/p/brownies-gourmet-karim-atelier-mlinotest-180g-650585",
    "img": "https://cdn1.interspar.at/cachableservlets/articleImage.dam/si/650585/mb_sub.jpg",
-   "checkedAt": "2026-12-11T06:34:49.607Z",
+   "checkedAt": "2026-12-12T06:25:48.221Z",
    "matchConfidence": "medium",
    "fs": "2026-11-17",
    "h": [
@@ -5189,7 +5189,7 @@
    "kind": "redna",
    "url": "https://online.spar.si/p/pralni-prasek-super-blue-freshnees-spar-80pranj-52kg-592162",
    "img": "https://cdn1.interspar.at/cachableservlets/articleImage.dam/si/592162/mb_sub.jpg",
-   "checkedAt": "2026-12-11T06:34:49.607Z",
+   "checkedAt": "2026-12-12T06:25:48.221Z",
    "matchConfidence": "medium",
    "fs": "2026-11-17",
    "h": [
@@ -5214,7 +5214,7 @@
    "kind": "redna",
    "url": "https://online.spar.si/p/pralni-prasek-super-green-freshnees-spar-80pranj-52kg-592153",
    "img": "https://cdn1.interspar.at/cachableservlets/articleImage.dam/si/592153/mb_sub.jpg",
-   "checkedAt": "2026-12-11T06:34:49.607Z",
+   "checkedAt": "2026-12-12T06:25:48.221Z",
    "matchConfidence": "medium",
    "fs": "2026-11-17",
    "h": [
@@ -5239,7 +5239,7 @@
    "kind": "redna",
    "url": "https://online.spar.si/p/pralni-prasek-super-sivka-in-mandelj-spar-80pranj-52kg-592156",
    "img": "https://cdn1.interspar.at/cachableservlets/articleImage.dam/si/592156/mb_sub.jpg",
-   "checkedAt": "2026-12-11T06:34:49.607Z",
+   "checkedAt": "2026-12-12T06:25:48.221Z",
    "matchConfidence": "medium",
    "fs": "2026-11-17",
    "h": [
@@ -5264,7 +5264,7 @@
    "kind": "redna",
    "url": "https://online.spar.si/p/zobna-pasta-triple-action-colgate-125ml-636942",
    "img": "https://cdn1.interspar.at/cachableservlets/articleImage.dam/si/636942/mb_sub.jpg",
-   "checkedAt": "2026-12-11T06:34:49.607Z",
+   "checkedAt": "2026-12-12T06:25:48.221Z",
    "matchConfidence": "medium",
    "fs": "2026-11-17",
    "h": [
@@ -5316,7 +5316,7 @@
    "kind": "akcija",
    "url": "https://online.spar.si/p/zobna-pasta-fluoride-sensodyne-2x75ml-642474",
    "img": "https://cdn1.interspar.at/cachableservlets/articleImage.dam/si/642474/mb_sub.jpg",
-   "checkedAt": "2026-12-11T06:34:49.607Z",
+   "checkedAt": "2026-12-12T06:25:48.221Z",
    "matchConfidence": "medium",
    "fs": "2026-11-17",
    "h": [
@@ -5343,7 +5343,7 @@
    "kind": "akcija",
    "url": "https://online.spar.si/p/zobna-pasta-extra-whitening-sensodyne-2x75ml-671611",
    "img": "https://cdn1.interspar.at/cachableservlets/articleImage.dam/si/671611/mb_sub.jpg",
-   "checkedAt": "2026-12-11T06:34:49.607Z",
+   "checkedAt": "2026-12-12T06:25:48.221Z",
    "matchConfidence": "medium",
    "fs": "2026-11-17",
    "h": [
@@ -5418,7 +5418,7 @@
    "kind": "redna",
    "url": "https://online.spar.si/p/tuna-v-naravnem-soku-s-budget-3x80g-670291",
    "img": "https://cdn1.interspar.at/cachableservlets/articleImage.dam/si/670291/mb_sub.jpg",
-   "checkedAt": "2026-12-11T06:34:49.607Z",
+   "checkedAt": "2026-12-12T06:25:48.221Z",
    "matchConfidence": "medium",
    "fs": "2026-11-17",
    "h": [
@@ -5447,7 +5447,7 @@
    "kind": "redna",
    "url": "https://online.spar.si/p/gel-za-pranje-perila-universal-s-budget-5l-681161",
    "img": "https://cdn1.interspar.at/cachableservlets/articleImage.dam/si/681161/mb_sub.jpg",
-   "checkedAt": "2026-12-11T06:34:49.607Z",
+   "checkedAt": "2026-12-12T06:25:48.221Z",
    "matchConfidence": "medium",
    "fs": "2026-11-17",
    "h": [
@@ -5472,7 +5472,7 @@
    "kind": "redna",
    "url": "https://online.spar.si/p/tablete-za-ciscenje-pomivalnega-stroja-lemon-splendid-31-597985",
    "img": "https://cdn1.interspar.at/cachableservlets/articleImage.dam/si/597985/mb_sub.jpg",
-   "checkedAt": "2026-12-11T06:34:49.607Z",
+   "checkedAt": "2026-12-12T06:25:48.221Z",
    "matchConfidence": "medium",
    "fs": "2026-11-17",
    "h": [
@@ -5497,7 +5497,7 @@
    "kind": "redna",
    "url": "https://online.spar.si/p/cistilo-za-lesene-povrsine-sweet-almond-splendid-15l-516922",
    "img": "https://cdn1.interspar.at/cachableservlets/articleImage.dam/si/516922/mb_sub.jpg",
-   "checkedAt": "2026-12-11T06:34:49.607Z",
+   "checkedAt": "2026-12-12T06:25:48.221Z",
    "matchConfidence": "medium",
    "fs": "2026-11-17",
    "h": [
@@ -5522,7 +5522,7 @@
    "kind": "redna",
    "url": "https://online.spar.si/p/univerzalno-cistilo-z-razprsilko-s-budget-750ml-664870",
    "img": "https://cdn1.interspar.at/cachableservlets/articleImage.dam/si/664870/mb_sub.jpg",
-   "checkedAt": "2026-12-11T06:34:49.607Z",
+   "checkedAt": "2026-12-12T06:25:48.221Z",
    "matchConfidence": "medium",
    "fs": "2026-11-17",
    "h": [
@@ -5547,7 +5547,7 @@
    "kind": "redna",
    "url": "https://online.spar.si/p/univerzalno-cistilo-red-flower-splendid-15-l-516939",
    "img": "https://cdn1.interspar.at/cachableservlets/articleImage.dam/si/516939/mb_sub.jpg",
-   "checkedAt": "2026-12-11T06:34:49.607Z",
+   "checkedAt": "2026-12-12T06:25:48.221Z",
    "matchConfidence": "medium",
    "fs": "2026-11-17",
    "h": [
@@ -5572,7 +5572,7 @@
    "kind": "redna",
    "url": "https://online.spar.si/p/univerzalno-cistilo-ocean-fresh-splendid-15l-516927",
    "img": "https://cdn1.interspar.at/cachableservlets/articleImage.dam/si/516927/mb_sub.jpg",
-   "checkedAt": "2026-12-11T06:34:49.607Z",
+   "checkedAt": "2026-12-12T06:25:48.221Z",
    "matchConfidence": "medium",
    "fs": "2026-11-17",
    "h": [
@@ -5597,7 +5597,7 @@
    "kind": "redna",
    "url": "https://online.spar.si/p/univerzalno-cistilo-blue-lagoon-splendid-15l-516929",
    "img": "https://cdn1.interspar.at/cachableservlets/articleImage.dam/si/516929/mb_sub.jpg",
-   "checkedAt": "2026-12-11T06:34:49.607Z",
+   "checkedAt": "2026-12-12T06:25:48.221Z",
    "matchConfidence": "medium",
    "fs": "2026-11-17",
    "h": [
@@ -5622,7 +5622,7 @@
    "kind": "redna",
    "url": "https://online.spar.si/p/toaletni-papir-3-slojni-vonj-kamilice-s-budget-150-list-101-640334",
    "img": "https://cdn1.interspar.at/cachableservlets/articleImage.dam/si/640334/mb_sub.jpg",
-   "checkedAt": "2026-12-11T06:34:49.607Z",
+   "checkedAt": "2026-12-12T06:25:48.221Z",
    "matchConfidence": "medium",
    "fs": "2026-11-17",
    "h": [
@@ -5651,7 +5651,7 @@
    "kind": "redna",
    "url": "https://online.spar.si/p/toaletni-papir-2-slojni-s-budget-180-list-81-640064",
    "img": "https://cdn1.interspar.at/cachableservlets/articleImage.dam/si/640064/mb_sub.jpg",
-   "checkedAt": "2026-12-11T06:34:49.607Z",
+   "checkedAt": "2026-12-12T06:25:48.221Z",
    "matchConfidence": "medium",
    "fs": "2026-11-17",
    "h": [
@@ -5758,7 +5758,7 @@
    "kind": "redna",
    "url": "https://online.spar.si/p/papirnate-brisace-3-slojne-lovely-41-404060",
    "img": "https://cdn1.interspar.at/cachableservlets/articleImage.dam/si/404060/mb_sub.jpg",
-   "checkedAt": "2026-12-11T06:34:49.607Z",
+   "checkedAt": "2026-12-12T06:25:48.221Z",
    "matchConfidence": "medium",
    "fs": "2026-11-17",
    "h": [
@@ -5787,7 +5787,7 @@
    "kind": "redna",
    "url": "https://online.spar.si/p/papirnate-brisace-3-slojne-lovely-31-679251",
    "img": "https://cdn1.interspar.at/cachableservlets/articleImage.dam/si/679251/mb_sub.jpg",
-   "checkedAt": "2026-12-11T06:34:49.607Z",
+   "checkedAt": "2026-12-12T06:25:48.221Z",
    "matchConfidence": "medium",
    "fs": "2026-11-17",
    "h": [
@@ -5893,7 +5893,7 @@
    "kind": "redna",
    "url": "https://online.spar.si/p/sampon-kopriva-cvet-ilirija-1l-320382",
    "img": "https://cdn1.interspar.at/cachableservlets/articleImage.dam/si/320382/mb_sub.jpg",
-   "checkedAt": "2026-12-11T06:34:49.607Z",
+   "checkedAt": "2026-12-12T06:25:48.221Z",
    "matchConfidence": "medium",
    "fs": "2026-11-17",
    "h": [
@@ -5918,7 +5918,7 @@
    "kind": "redna",
    "url": "https://online.spar.si/p/sampon-kopriva-cvet-ilirija-500ml-320381",
    "img": "https://cdn1.interspar.at/cachableservlets/articleImage.dam/si/320381/mb_sub.jpg",
-   "checkedAt": "2026-12-11T06:34:49.607Z",
+   "checkedAt": "2026-12-12T06:25:48.221Z",
    "matchConfidence": "medium",
    "fs": "2026-11-17",
    "h": [
@@ -5946,7 +5946,7 @@
    "kind": "akcija",
    "url": "https://online.spar.si/p/moski-sampon-s-hmeljem-schauma-400ml-305654",
    "img": "https://cdn1.interspar.at/cachableservlets/articleImage.dam/si/305654/mb_sub.jpg",
-   "checkedAt": "2026-12-11T06:34:49.607Z",
+   "checkedAt": "2026-12-12T06:25:48.221Z",
    "matchConfidence": "medium",
    "fs": "2026-11-17",
    "h": [
@@ -6007,7 +6007,7 @@
    "kind": "redna",
    "url": "https://online.spar.si/p/sampon-za-lase-kopriva-ilirija-230ml-110413",
    "img": "https://cdn1.interspar.at/cachableservlets/articleImage.dam/si/110413/mb_sub.jpg",
-   "checkedAt": "2026-12-11T06:34:49.607Z",
+   "checkedAt": "2026-12-12T06:25:48.221Z",
    "matchConfidence": "medium",
    "fs": "2026-11-17",
    "h": [
@@ -6034,7 +6034,7 @@
    "kind": "akcija",
    "url": "https://online.spar.si/p/gel-za-prhanje-sport-fa-400ml-xxl-331092",
    "img": "https://cdn1.interspar.at/cachableservlets/articleImage.dam/si/331092/mb_sub.jpg",
-   "checkedAt": "2026-12-11T06:34:49.607Z",
+   "checkedAt": "2026-12-12T06:25:48.221Z",
    "matchConfidence": "medium",
    "fs": "2026-11-17",
    "h": [
@@ -6092,7 +6092,7 @@
    "kind": "redna",
    "url": "https://online.spar.si/p/gel-za-prhanje-ph-55-isana-250ml-643516",
    "img": "https://cdn1.interspar.at/cachableservlets/articleImage.dam/si/643516/mb_sub.jpg",
-   "checkedAt": "2026-12-11T06:34:49.607Z",
+   "checkedAt": "2026-12-12T06:25:48.221Z",
    "matchConfidence": "medium",
    "fs": "2026-11-17",
    "h": [
@@ -6297,7 +6297,7 @@
    "kind": "redna",
    "url": "https://online.spar.si/p/alu-folija-20m-s-budget-11-605106",
    "img": "https://cdn1.interspar.at/cachableservlets/articleImage.dam/si/605106/mb_sub.jpg",
-   "checkedAt": "2026-12-11T06:34:49.607Z",
+   "checkedAt": "2026-12-12T06:25:48.221Z",
    "matchConfidence": "medium",
    "fs": "2026-11-17",
    "h": [
@@ -6350,7 +6350,7 @@
    "kind": "redna",
    "url": "https://online.spar.si/p/folija-za-zivila-30m-spar-11-605112",
    "img": "https://cdn1.interspar.at/cachableservlets/articleImage.dam/si/605112/mb_sub.jpg",
-   "checkedAt": "2026-12-11T06:34:49.607Z",
+   "checkedAt": "2026-12-12T06:25:48.221Z",
    "matchConfidence": "medium",
    "fs": "2026-11-17",
    "h": [
@@ -6374,7 +6374,7 @@
    "kind": "redna",
    "url": "https://online.spar.si/p/folija-za-zivila-45x29cm-perforirana-spar-501-605114",
    "img": "https://cdn1.interspar.at/cachableservlets/articleImage.dam/si/605114/mb_sub.jpg",
-   "checkedAt": "2026-12-11T06:34:49.607Z",
+   "checkedAt": "2026-12-12T06:25:48.221Z",
    "matchConfidence": "medium",
    "fs": "2026-11-17",
    "h": [
@@ -6401,7 +6401,7 @@
    "kind": "akcija",
    "url": "https://online.spar.si/p/alkaline-baterije-aa-power-philips-201-654875",
    "img": "https://cdn1.interspar.at/cachableservlets/articleImage.dam/si/654875/mb_sub.jpg",
-   "checkedAt": "2026-12-11T06:34:49.607Z",
+   "checkedAt": "2026-12-12T06:25:48.221Z",
    "matchConfidence": "medium",
    "fs": "2026-11-17",
    "h": [
@@ -6454,7 +6454,7 @@
    "kind": "redna",
    "url": "https://online.spar.si/p/baterije-aa-varta-41-337415",
    "img": "https://cdn1.interspar.at/cachableservlets/articleImage.dam/si/337415/mb_sub.jpg",
-   "checkedAt": "2026-12-11T06:34:49.607Z",
+   "checkedAt": "2026-12-12T06:25:48.221Z",
    "matchConfidence": "medium",
    "fs": "2026-11-17",
    "h": [
@@ -6487,7 +6487,7 @@
    "kind": "redna",
    "url": "https://online.spar.si/p/baterije-llx-aa-varta-21-352961",
    "img": "https://cdn1.interspar.at/cachableservlets/articleImage.dam/si/352961/mb_sub.jpg",
-   "checkedAt": "2026-12-11T06:34:49.607Z",
+   "checkedAt": "2026-12-12T06:25:48.221Z",
    "matchConfidence": "medium",
    "fs": "2026-11-17",
    "h": [
@@ -6520,7 +6520,7 @@
    "kind": "redna",
    "url": "https://online.spar.si/p/baterije-aa-high-energy-varta-41-239994",
    "img": "https://cdn1.interspar.at/cachableservlets/articleImage.dam/si/239994/mb_sub.jpg",
-   "checkedAt": "2026-12-01T07:12:52.720Z",
+   "checkedAt": "2026-12-12T06:25:48.221Z",
    "matchConfidence": "medium",
    "fs": "2026-11-17",
    "h": [
@@ -6689,7 +6689,7 @@
    "price": 3.69,
    "kind": "redna",
    "url": "https://www.tus.si/izdelki/sampon-cvet-zeleno-jabolko-1-l/",
-   "checkedAt": "2026-12-10T06:44:46.268Z",
+   "checkedAt": "2026-12-12T06:25:48.221Z",
    "matchConfidence": "medium",
    "fs": "2026-11-17",
    "h": [
@@ -6707,10 +6707,10 @@
    "amount": 1,
    "unit": "l",
    "pack": "1 l",
-   "price": 4.19,
-   "kind": "redna",
+   "price": 3.79,
+   "kind": "akcija",
    "url": "https://www.tus.si/izdelki/sampon-cvet-kopriva-za-mastne-lase-1-l/",
-   "checkedAt": "2026-12-11T06:34:49.607Z",
+   "checkedAt": "2026-12-12T06:25:48.221Z",
    "matchConfidence": "medium",
    "fs": "2026-11-17",
    "h": [
@@ -6749,8 +6749,14 @@
     {
      "d": "2026-12-10",
      "p": 4.19
+    },
+    {
+     "d": "2026-12-12",
+     "p": 3.79
     }
-   ]
+   ],
+   "regularPrice": 4.19,
+   "promoPrice": 3.79
   },
   {
    "store": "Tuš",
@@ -6763,7 +6769,7 @@
    "price": 4.19,
    "kind": "redna",
    "url": "https://www.tus.si/izdelki/sampon-cvet-breza-1-l/",
-   "checkedAt": "2026-12-11T06:34:49.607Z",
+   "checkedAt": "2026-12-12T06:25:48.221Z",
    "matchConfidence": "medium",
    "fs": "2026-11-17",
    "h": [
@@ -6878,7 +6884,7 @@
    "price": 1.75,
    "kind": "akcija",
    "url": "https://www.tus.si/izdelki/kakav-za-kolace-70-g/",
-   "checkedAt": "2026-12-11T06:34:49.607Z",
+   "checkedAt": "2026-12-12T06:25:48.221Z",
    "matchConfidence": "medium",
    "fs": "2026-11-17",
    "h": [
@@ -6931,7 +6937,7 @@
    "promoPrice": 2.99,
    "kind": "akcija",
    "url": "https://www.tus.si/izdelki/alu-folija-alufix-20m-30cm/",
-   "checkedAt": "2026-12-11T06:34:49.607Z",
+   "checkedAt": "2026-12-12T06:25:48.221Z",
    "matchConfidence": "medium",
    "fs": "2026-11-17",
    "h": [
@@ -6952,7 +6958,7 @@
    "price": 3.04,
    "kind": "akcija",
    "url": "https://www.tus.si/izdelki/aluminijasta-folija-vigo-premium-v-roli-20-m-x-29-cm/",
-   "checkedAt": "2026-12-11T06:34:49.607Z",
+   "checkedAt": "2026-12-12T06:25:48.221Z",
    "matchConfidence": "medium",
    "fs": "2026-11-17",
    "h": [
@@ -7103,7 +7109,7 @@
    "price": 12.99,
    "kind": "akcija",
    "url": "https://www.tus.si/izdelki/pralni-prasek-weisser-riese-universal-pwd-45-pranj-225-kg/",
-   "checkedAt": "2026-12-11T06:34:49.607Z",
+   "checkedAt": "2026-12-12T06:25:48.221Z",
    "matchConfidence": "medium",
    "fs": "2026-11-17",
    "h": [
@@ -7142,7 +7148,7 @@
    "price": 2.99,
    "kind": "akcija",
    "url": "https://www.tus.si/izdelki/vrecke-za-smeti-vigo-odisavljene-100-reciklirane-zelo-mocne-s-trakom-35-l-15-1/",
-   "checkedAt": "2026-12-11T06:34:49.607Z",
+   "checkedAt": "2026-12-12T06:25:48.221Z",
    "matchConfidence": "medium",
    "fs": "2026-11-17",
    "h": [
@@ -7193,7 +7199,7 @@
    "price": 2.79,
    "kind": "akcija",
    "url": "https://www.tus.si/izdelki/vrecke-za-smeti-vigo-100-reciklirane-odisavljene-zelo-mocne-s-trakom-60-l-10-1/",
-   "checkedAt": "2026-12-11T06:34:49.607Z",
+   "checkedAt": "2026-12-12T06:25:48.221Z",
    "matchConfidence": "medium",
    "fs": "2026-11-17",
    "h": [
@@ -7240,7 +7246,7 @@
    "price": 2.79,
    "kind": "akcija",
    "url": "https://www.tus.si/izdelki/vrecke-bio-za-smeti-vigo-35-l-10-1/",
-   "checkedAt": "2026-12-11T06:34:49.607Z",
+   "checkedAt": "2026-12-12T06:25:48.221Z",
    "matchConfidence": "medium",
    "fs": "2026-11-17",
    "h": [
@@ -7283,7 +7289,7 @@
    "price": 3.59,
    "kind": "redna",
    "url": "https://www.tus.si/izdelki/zobna-pasta-oral-b-complete-extra-white-75-ml/",
-   "checkedAt": "2026-12-11T06:34:49.607Z",
+   "checkedAt": "2026-12-12T06:25:48.221Z",
    "matchConfidence": "medium",
    "fs": "2026-11-17",
    "h": [
@@ -7340,7 +7346,7 @@
    "price": 2.89,
    "kind": "akcija",
    "url": "https://www.tus.si/izdelki/zobna-pasta-oral-b-complete-ultimate-fresh-75-ml/",
-   "checkedAt": "2026-12-11T06:34:49.607Z",
+   "checkedAt": "2026-12-12T06:25:48.221Z",
    "matchConfidence": "medium",
    "fs": "2026-11-17",
    "h": [
@@ -7408,7 +7414,7 @@
    "price": 4.69,
    "kind": "akcija",
    "url": "https://www.tus.si/izdelki/zobna-pasta-lacalut-sensitive-75-ml/",
-   "checkedAt": "2026-12-11T06:34:49.607Z",
+   "checkedAt": "2026-12-12T06:25:48.221Z",
    "matchConfidence": "medium",
    "fs": "2026-11-17",
    "h": [
@@ -7494,7 +7500,7 @@
    "promoPrice": 2.99,
    "kind": "akcija",
    "url": "https://www.tus.si/izdelki/toaletni-papir-paloma-limited-print-3sl-12-1/",
-   "checkedAt": "2026-12-11T06:34:49.607Z",
+   "checkedAt": "2026-12-12T06:25:48.221Z",
    "matchConfidence": "medium",
    "fs": "2026-11-17",
    "h": [
@@ -7515,7 +7521,7 @@
    "price": 5.79,
    "kind": "akcija",
    "url": "https://www.tus.si/izdelki/toaletni-papir-paloma-comfort-3sl-16-1/",
-   "checkedAt": "2026-12-11T06:34:49.607Z",
+   "checkedAt": "2026-12-12T06:25:48.221Z",
    "matchConfidence": "medium",
    "fs": "2026-11-17",
    "h": [
@@ -7562,7 +7568,7 @@
    "price": 2.19,
    "kind": "akcija",
    "url": "https://www.tus.si/izdelki/toaletni-papir-paloma-classic-3sl-10-1/",
-   "checkedAt": "2026-12-11T06:34:49.607Z",
+   "checkedAt": "2026-12-12T06:25:48.221Z",
    "matchConfidence": "medium",
    "fs": "2026-11-17",
    "h": [
@@ -7613,7 +7619,7 @@
    "price": 7.97,
    "kind": "redna",
    "url": "https://www.tus.si/izdelki/toaletni-papir-deluxe-sensitiv-silk-4-sl-10-1/",
-   "checkedAt": "2026-12-11T06:34:49.607Z",
+   "checkedAt": "2026-12-12T06:25:48.221Z",
    "matchConfidence": "medium",
    "fs": "2026-11-17",
    "h": [
@@ -7706,7 +7712,7 @@
    "price": 1.44,
    "kind": "akcija",
    "url": "https://www.tus.si/izdelki/folija-za-zivila-vigo-premium-v-skatli-z-rezilom-30-m-x-29-cm/",
-   "checkedAt": "2026-12-11T06:34:49.607Z",
+   "checkedAt": "2026-12-12T06:25:48.221Z",
    "matchConfidence": "medium",
    "fs": "2026-11-17",
    "h": [
@@ -7817,7 +7823,7 @@
    "promoPrice": 6.99,
    "kind": "akcija",
    "url": "https://www.tus.si/izdelki/meso-mleto-z-dezele-mesano-900-g-2/",
-   "checkedAt": "2026-12-11T06:34:49.607Z",
+   "checkedAt": "2026-12-12T06:25:48.221Z",
    "matchConfidence": "medium",
    "fs": "2026-11-17",
    "h": [
@@ -7868,7 +7874,7 @@
    "kind": "redna",
    "url": "https://mercatoronline.si/izdelek/17607242/sampon-za-lase-in-telo-afrodita-argan-1-l",
    "img": "https://mercatoronline.si/img/cache/products/4537/product_small_image/00116162.jpg",
-   "checkedAt": "2026-12-11T06:34:49.607Z",
+   "checkedAt": "2026-12-12T06:25:48.221Z",
    "matchConfidence": "medium",
    "fs": "2026-11-18",
    "h": [
@@ -8113,7 +8119,7 @@
    "kind": "redna",
    "url": "https://online.spar.si/p/zobna-pasta-triple-action-colgate-75ml-635693",
    "img": "https://cdn1.interspar.at/cachableservlets/articleImage.dam/si/635693/mb_sub.jpg",
-   "checkedAt": "2026-12-11T06:34:49.607Z",
+   "checkedAt": "2026-12-12T06:25:48.221Z",
    "matchConfidence": "medium",
    "fs": "2026-11-18",
    "h": [
@@ -8229,7 +8235,7 @@
    "kind": "akcija",
    "url": "https://online.spar.si/p/kuhinjske-brisace-3-slojne-love-print-teta-violeta-31-537366",
    "img": "https://cdn1.interspar.at/cachableservlets/articleImage.dam/si/537366/mb_sub.jpg",
-   "checkedAt": "2026-12-11T06:34:49.607Z",
+   "checkedAt": "2026-12-12T06:25:48.221Z",
    "matchConfidence": "medium",
    "fs": "2026-11-18",
    "h": [
@@ -8279,7 +8285,7 @@
    "kind": "redna",
    "url": "https://online.spar.si/p/sampon-za-lase-cesen-ilirija-230ml-579943",
    "img": "https://cdn1.interspar.at/cachableservlets/articleImage.dam/si/579943/mb_sub.jpg",
-   "checkedAt": "2026-12-11T06:34:49.607Z",
+   "checkedAt": "2026-12-12T06:25:48.221Z",
    "matchConfidence": "medium",
    "fs": "2026-11-18",
    "h": [
@@ -8307,7 +8313,7 @@
    "kind": "akcija",
    "url": "https://online.spar.si/p/gel-za-prhanje-divine-moments-fa-400ml-584000",
    "img": "https://cdn1.interspar.at/cachableservlets/articleImage.dam/si/584000/mb_sub.jpg",
-   "checkedAt": "2026-12-11T06:34:49.607Z",
+   "checkedAt": "2026-12-12T06:25:48.221Z",
    "matchConfidence": "medium",
    "fs": "2026-11-18",
    "h": [
@@ -8335,7 +8341,7 @@
    "kind": "akcija",
    "url": "https://online.spar.si/p/gel-za-prhanje-blueberry-yogurt-fa-400ml-681438",
    "img": "https://cdn1.interspar.at/cachableservlets/articleImage.dam/si/681438/mb_sub.jpg",
-   "checkedAt": "2026-12-11T06:34:49.607Z",
+   "checkedAt": "2026-12-12T06:25:48.221Z",
    "matchConfidence": "medium",
    "fs": "2026-11-18",
    "h": [
@@ -8360,7 +8366,7 @@
    "kind": "redna",
    "url": "https://online.spar.si/p/alu-folija-power-15m-spar-605103",
    "img": "https://cdn1.interspar.at/cachableservlets/articleImage.dam/si/605103/mb_sub.jpg",
-   "checkedAt": "2026-12-11T06:34:49.607Z",
+   "checkedAt": "2026-12-12T06:25:48.221Z",
    "matchConfidence": "medium",
    "fs": "2026-11-18",
    "h": [
@@ -8808,7 +8814,7 @@
    "price": 21.89,
    "kind": "akcija",
    "url": "https://www.tus.si/izdelki/pralni-prasek-dash-regular-66-pranj-33-kg/",
-   "checkedAt": "2026-12-10T06:44:46.268Z",
+   "checkedAt": "2026-12-12T06:25:48.221Z",
    "matchConfidence": "medium",
    "fs": "2026-11-18",
    "h": [
@@ -8914,7 +8920,7 @@
    "kind": "redna",
    "url": "https://www.hofer.si/izdelek/no-brand-trajno-mleko-brez-zamaska-1-5-000000000000676958",
    "img": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/png/scaleWidth/400/02a1cb1d-ffc0-43d4-9bfb-28f84979cdab/no-brand-trajno-mleko-brez-zamaska-1-5",
-   "checkedAt": "2026-12-11T06:34:49.607Z",
+   "checkedAt": "2026-12-12T06:25:48.221Z",
    "matchConfidence": "medium",
    "fs": "2026-11-18",
    "h": [
@@ -8940,7 +8946,7 @@
    "kind": "redna",
    "url": "https://www.hofer.si/izdelek/lacura-tekoce-milo-000000000000479002",
    "img": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/png/scaleWidth/400/78772cee-d750-431b-9af9-1b26a8623a88/lacura-tekoce-milo",
-   "checkedAt": "2026-12-11T06:34:49.607Z",
+   "checkedAt": "2026-12-12T06:25:48.221Z",
    "matchConfidence": "medium",
    "fs": "2026-11-18",
    "h": [
@@ -8965,7 +8971,7 @@
    "kind": "redna",
    "url": "https://mercatoronline.si/izdelek/19902290/vrecke-za-smeti-disece-dax-35-l-15-1",
    "img": "https://mercatoronline.si/img/cache/products/7190/product_small_image/00829981.jpg",
-   "checkedAt": "2026-12-11T06:34:49.607Z",
+   "checkedAt": "2026-12-12T06:25:48.221Z",
    "matchConfidence": "low",
    "fs": "2026-11-18",
    "h": [
@@ -8994,7 +9000,7 @@
    "kind": "redna",
    "url": "https://online.spar.si/p/vrecke-za-smeti-35l-s-trakom-spar-301-594634",
    "img": "https://cdn1.interspar.at/cachableservlets/articleImage.dam/si/594634/mb_sub.jpg",
-   "checkedAt": "2026-12-11T06:34:49.607Z",
+   "checkedAt": "2026-12-12T06:25:48.221Z",
    "matchConfidence": "low",
    "fs": "2026-11-18",
    "h": [
@@ -9019,7 +9025,7 @@
    "kind": "redna",
    "url": "https://online.spar.si/p/vrecke-za-smeti-45l-s-trakom-spar-201-594635",
    "img": "https://cdn1.interspar.at/cachableservlets/articleImage.dam/si/594635/mb_sub.jpg",
-   "checkedAt": "2026-12-11T06:34:49.607Z",
+   "checkedAt": "2026-12-12T06:25:48.221Z",
    "matchConfidence": "low",
    "fs": "2026-11-18",
    "h": [
@@ -9044,7 +9050,7 @@
    "kind": "redna",
    "url": "https://online.spar.si/p/disece-vrecke-za-smeti-30l-s-trakom-spar-201-594643",
    "img": "https://cdn1.interspar.at/cachableservlets/articleImage.dam/si/594643/mb_sub.jpg",
-   "checkedAt": "2026-12-11T06:34:49.607Z",
+   "checkedAt": "2026-12-12T06:25:48.221Z",
    "matchConfidence": "low",
    "fs": "2026-11-18",
    "h": [
@@ -9069,7 +9075,7 @@
    "kind": "redna",
    "url": "https://online.spar.si/p/eko-vrecke-za-smeti-20l-s-trakom-spar-251-594648",
    "img": "https://cdn1.interspar.at/cachableservlets/articleImage.dam/si/594648/mb_sub.jpg",
-   "checkedAt": "2026-12-11T06:34:49.607Z",
+   "checkedAt": "2026-12-12T06:25:48.221Z",
    "matchConfidence": "low",
    "fs": "2026-11-18",
    "h": [
@@ -9258,7 +9264,7 @@
    "kind": "redna",
    "url": "https://mercatoronline.si/izdelek/5322751/sampon-za-lase-kopriva-amp-panteol-afrodita-1-l",
    "img": "https://mercatoronline.si/img/cache/products/4537/product_small_image/00288043.jpg",
-   "checkedAt": "2026-12-11T06:34:49.607Z",
+   "checkedAt": "2026-12-12T06:25:48.221Z",
    "matchConfidence": "medium",
    "fs": "2026-11-19",
    "h": [
@@ -9283,7 +9289,7 @@
    "kind": "redna",
    "url": "https://mercatoronline.si/izdelek/24511/fina-jodirana-morska-paska-sol-solana-pag-zop-1-kg",
    "img": "https://mercatoronline.si/img/cache//markers/discount_marker_small/oznacevalec_80x_px20.png",
-   "checkedAt": "2026-12-11T06:34:49.607Z",
+   "checkedAt": "2026-12-12T06:25:48.221Z",
    "matchConfidence": "medium",
    "fs": "2026-11-19",
    "h": [
@@ -9308,7 +9314,7 @@
    "kind": "redna",
    "url": "https://online.spar.si/p/wrap-losos-in-mango-kari-sushi-4you-210g-21-684708",
    "img": "https://cdn1.interspar.at/cachableservlets/articleImage.dam/si/684708/mb_sub.jpg",
-   "checkedAt": "2026-12-11T06:34:49.607Z",
+   "checkedAt": "2026-12-12T06:25:48.221Z",
    "matchConfidence": "medium",
    "fs": "2026-11-19",
    "h": [
@@ -9383,7 +9389,7 @@
    "kind": "redna",
    "url": "https://online.spar.si/p/gel-za-pranje-perila-color-s-budget-5l-681162",
    "img": "https://cdn1.interspar.at/cachableservlets/articleImage.dam/si/681162/mb_sub.jpg",
-   "checkedAt": "2026-12-10T06:44:46.268Z",
+   "checkedAt": "2026-12-12T06:25:48.221Z",
    "matchConfidence": "medium",
    "fs": "2026-11-19",
    "h": [
@@ -9409,7 +9415,7 @@
    "kind": "akcija",
    "url": "https://online.spar.si/p/papir-za-peko-v-listih-38x42cm-alufix-201-305536",
    "img": "https://cdn1.interspar.at/cachableservlets/articleImage.dam/si/305536/mb_sub.jpg",
-   "checkedAt": "2026-12-11T06:34:49.607Z",
+   "checkedAt": "2026-12-12T06:25:48.221Z",
    "matchConfidence": "medium",
    "fs": "2026-11-19",
    "h": [
@@ -9567,7 +9573,7 @@
    "price": 4.69,
    "kind": "akcija",
    "url": "https://www.tus.si/izdelki/zobna-pasta-lacalut-aktiv-75-ml/",
-   "checkedAt": "2026-12-11T06:34:49.607Z",
+   "checkedAt": "2026-12-12T06:25:48.221Z",
    "matchConfidence": "medium",
    "fs": "2026-11-19",
    "h": [
@@ -9664,7 +9670,7 @@
    "kind": "redna",
    "url": "https://mercatoronline.si/izdelek/20199549/zobna-pasta-triple-protection-fresh-amp-minty-aquafresh-duopack-2-x-75-ml",
    "img": "https://mercatoronline.si/img/cache//markers/discount_marker_small/oznacevalec_80x_px25.png",
-   "checkedAt": "2026-12-11T06:34:49.607Z",
+   "checkedAt": "2026-12-12T06:25:48.221Z",
    "matchConfidence": "medium",
    "fs": "2026-11-20",
    "h": [
@@ -11030,7 +11036,7 @@
    "kind": "akcija",
    "url": "https://mercatoronline.si/izdelek/173751/vrecke-za-smeti-alufix-35-l-25-kosov",
    "img": "https://mercatoronline.si/img/cache/products/4337/product_small_image/00054186.jpg",
-   "checkedAt": "2026-12-11T06:34:49.607Z",
+   "checkedAt": "2026-12-12T06:25:48.221Z",
    "matchConfidence": "medium",
    "fs": "2026-11-24",
    "h": [
@@ -11473,7 +11479,7 @@
    "kind": "redna",
    "url": "https://online.spar.si/p/gel-za-prhanje-sport-fa-men-250ml-252637",
    "img": "https://cdn1.interspar.at/cachableservlets/articleImage.dam/si/252637/mb_sub.jpg",
-   "checkedAt": "2026-12-11T06:34:49.607Z",
+   "checkedAt": "2026-12-12T06:25:48.221Z",
    "matchConfidence": "medium",
    "fs": "2026-11-25",
    "h": [
@@ -11667,7 +11673,7 @@
    "price": 7.19,
    "kind": "akcija",
    "url": "https://www.tus.si/izdelki/nogavica-s-sladkarijami-k-pop-demon-hunters-190-g/",
-   "checkedAt": "2026-12-11T06:34:49.607Z",
+   "checkedAt": "2026-12-12T06:25:48.221Z",
    "matchConfidence": "medium",
    "fs": "2026-11-25",
    "h": [
@@ -11694,7 +11700,7 @@
    "price": 7.19,
    "kind": "akcija",
    "url": "https://www.tus.si/izdelki/nogavica-s-sladkarijami-jezek-sonic-190-g/",
-   "checkedAt": "2026-12-11T06:34:49.607Z",
+   "checkedAt": "2026-12-12T06:25:48.221Z",
    "matchConfidence": "medium",
    "fs": "2026-11-25",
    "h": [
@@ -11721,7 +11727,7 @@
    "price": 7.19,
    "kind": "akcija",
    "url": "https://www.tus.si/izdelki/nogavica-s-sladkarijami-dinozaver-190-g/",
-   "checkedAt": "2026-12-11T06:34:49.607Z",
+   "checkedAt": "2026-12-12T06:25:48.221Z",
    "matchConfidence": "medium",
    "fs": "2026-11-25",
    "h": [
@@ -11748,7 +11754,7 @@
    "price": 8.29,
    "kind": "redna",
    "url": "https://www.tus.si/izdelki/nogavica-s-sladkarijami-princesa-alysell-190-g/",
-   "checkedAt": "2026-12-11T06:34:49.607Z",
+   "checkedAt": "2026-12-12T06:25:48.221Z",
    "matchConfidence": "medium",
    "fs": "2026-11-25",
    "h": [
@@ -11815,7 +11821,7 @@
    "kind": "redna",
    "url": "https://mercatoronline.si/izdelek/15948175/mleto-piscancje-meso-pivka-pakirano-400-g-ik",
    "img": "https://mercatoronline.si/img/cache//markers/discount_marker_small/oznacevalec_80x_px24.png",
-   "checkedAt": "2026-12-11T06:34:49.607Z",
+   "checkedAt": "2026-12-12T06:25:48.221Z",
    "matchConfidence": "medium",
    "fs": "2026-11-26",
    "h": [
@@ -11840,7 +11846,7 @@
    "kind": "redna",
    "url": "https://mercatoronline.si/izdelek/19779600/gel-za-prhanje-spa-minerals-olea-300-ml",
    "img": "https://mercatoronline.si/img/cache/products/6296/product_small_image/00443804.jpg",
-   "checkedAt": "2026-12-11T06:34:49.607Z",
+   "checkedAt": "2026-12-12T06:25:48.221Z",
    "matchConfidence": "medium",
    "fs": "2026-11-26",
    "h": [
@@ -11890,7 +11896,7 @@
    "kind": "redna",
    "url": "https://mercatoronline.si/izdelek/1136927/papirnate-brisace-paloma-design-2-1-2-slojne-50-listicev",
    "img": "https://mercatoronline.si/img/cache/products/4441/product_small_image/00661014.jpg",
-   "checkedAt": "2026-12-11T06:34:49.607Z",
+   "checkedAt": "2026-12-12T06:25:48.221Z",
    "matchConfidence": "medium",
    "fs": "2026-11-26",
    "h": [
@@ -11915,7 +11921,7 @@
    "kind": "redna",
    "url": "https://online.spar.si/p/jedilna-morska-sol-nejodirana-fina-s-budget-1kg-654861",
    "img": "https://cdn1.interspar.at/cachableservlets/articleImage.dam/si/654861/mb_sub.jpg",
-   "checkedAt": "2026-12-11T06:34:49.607Z",
+   "checkedAt": "2026-12-12T06:25:48.221Z",
    "matchConfidence": "medium",
    "fs": "2026-11-26",
    "h": [
@@ -11940,7 +11946,7 @@
    "kind": "redna",
    "url": "https://online.spar.si/p/jodirana-morska-sol-fina-droga-1kg-116167",
    "img": "https://cdn1.interspar.at/cachableservlets/articleImage.dam/si/116167/mb_sub.jpg",
-   "checkedAt": "2026-12-11T06:34:49.607Z",
+   "checkedAt": "2026-12-12T06:25:48.221Z",
    "matchConfidence": "medium",
    "fs": "2026-11-26",
    "h": [
@@ -12112,7 +12118,7 @@
    "kind": "akcija",
    "url": "https://online.spar.si/p/toaletni-papir-3-slojni-breskev-strongsoft-violeta-201-615407",
    "img": "https://cdn1.interspar.at/cachableservlets/articleImage.dam/si/615407/mb_sub.jpg",
-   "checkedAt": "2026-12-11T06:34:49.607Z",
+   "checkedAt": "2026-12-12T06:25:48.221Z",
    "matchConfidence": "medium",
    "fs": "2026-11-27",
    "h": [
@@ -12191,7 +12197,7 @@
    "kind": "redna",
    "url": "https://online.spar.si/p/toaletni-papir-paloma-3-slojni-limited-edition-flower-121-134listicev-661583",
    "img": "https://cdn1.interspar.at/cachableservlets/articleImage.dam/si/661583/mb_sub.jpg",
-   "checkedAt": "2026-12-11T06:34:49.607Z",
+   "checkedAt": "2026-12-12T06:25:48.221Z",
    "matchConfidence": "medium",
    "fs": "2026-11-28",
    "h": [
@@ -12216,7 +12222,7 @@
    "kind": "redna",
    "url": "https://online.spar.si/p/alu-folija-piskar-20mx30cm-11-633729",
    "img": "https://cdn1.interspar.at/cachableservlets/articleImage.dam/si/633729/mb_sub.jpg",
-   "checkedAt": "2026-12-11T06:34:49.607Z",
+   "checkedAt": "2026-12-12T06:25:48.221Z",
    "matchConfidence": "medium",
    "fs": "2026-11-28",
    "h": [
@@ -12266,7 +12272,7 @@
    "kind": "redna",
    "url": "https://online.spar.si/p/zobna-pasta-total-original-colgate-100ml-565173",
    "img": "https://cdn1.interspar.at/cachableservlets/articleImage.dam/si/565173/mb_sub.jpg",
-   "checkedAt": "2026-12-11T06:34:49.607Z",
+   "checkedAt": "2026-12-12T06:25:48.221Z",
    "matchConfidence": "medium",
    "fs": "2026-11-29",
    "h": [
@@ -12291,7 +12297,7 @@
    "kind": "redna",
    "url": "https://online.spar.si/p/jajca-za-peko-iz-hlevske-reje-m-spar-101-588275",
    "img": "https://cdn1.interspar.at/cachableservlets/articleImage.dam/si/588275/mb_sub.jpg",
-   "checkedAt": "2026-12-11T06:34:49.607Z",
+   "checkedAt": "2026-12-12T06:25:48.221Z",
    "matchConfidence": "medium",
    "fs": "2026-11-29",
    "h": [
@@ -12445,7 +12451,7 @@
    "kind": "redna",
    "url": "https://www.hofer.si/izdelek/lacura-kremni-gel-za-prhanje-000000000000530577",
    "img": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/png/scaleWidth/400/51821d54-5ec4-430c-814d-fdc58a45a7a3/lacura-kremni-gel-za-prhanje",
-   "checkedAt": "2026-12-11T06:34:49.607Z",
+   "checkedAt": "2026-12-12T06:25:48.221Z",
    "matchConfidence": "medium",
    "fs": "2026-12-01",
    "h": [
@@ -12666,7 +12672,7 @@
    "kind": "akcija",
    "url": "https://online.spar.si/p/baterije-aa-duracell-81-458543",
    "img": "https://cdn1.interspar.at/cachableservlets/articleImage.dam/si/458543/mb_sub.jpg",
-   "checkedAt": "2026-12-11T06:34:49.607Z",
+   "checkedAt": "2026-12-12T06:25:48.221Z",
    "matchConfidence": "medium",
    "fs": "2026-12-02",
    "h": [
@@ -13002,7 +13008,7 @@
    "kind": "redna",
    "url": "https://mercatoronline.si/izdelek/20203922/toaletni-papir-silky-soft-olala-3-slojni-24-1",
    "img": "https://mercatoronline.si/img/cache//markers/discount_marker_small/oznacevalec_80x_px6.png",
-   "checkedAt": "2026-12-11T06:34:49.607Z",
+   "checkedAt": "2026-12-12T06:25:48.221Z",
    "matchConfidence": "medium",
    "fs": "2026-12-03",
    "h": [
@@ -13029,7 +13035,7 @@
    "kind": "akcija",
    "url": "https://mercatoronline.si/izdelek/19772797/zobna-pasta-advanced-white-colgate-125-ml",
    "img": "https://mercatoronline.si/img/cache/products/4377/product_small_image/00419411.jpg",
-   "checkedAt": "2026-12-11T06:34:49.607Z",
+   "checkedAt": "2026-12-12T06:25:48.221Z",
    "matchConfidence": "medium",
    "fs": "2026-12-03",
    "h": [
@@ -13056,7 +13062,7 @@
    "kind": "akcija",
    "url": "https://mercatoronline.si/izdelek/19772731/zobna-pasta-max-fresh-colgate-125-ml",
    "img": "https://mercatoronline.si/img/cache/products/4377/product_small_image/00419356.jpg",
-   "checkedAt": "2026-12-11T06:34:49.607Z",
+   "checkedAt": "2026-12-12T06:25:48.221Z",
    "matchConfidence": "medium",
    "fs": "2026-12-03",
    "h": [
@@ -13083,7 +13089,7 @@
    "kind": "akcija",
    "url": "https://mercatoronline.si/izdelek/19772753/zobna-pasta-advanced-white-charcoal-colgate-125-ml",
    "img": "https://mercatoronline.si/img/cache/products/4377/product_small_image/00419400.jpg",
-   "checkedAt": "2026-12-11T06:34:49.607Z",
+   "checkedAt": "2026-12-12T06:25:48.221Z",
    "matchConfidence": "medium",
    "fs": "2026-12-03",
    "h": [
@@ -13250,7 +13256,7 @@
    "kind": "redna",
    "url": "https://online.spar.si/p/vrecke-za-smeti-s-trakom-swirl-40l121-220587",
    "img": "https://cdn1.interspar.at/cachableservlets/articleImage.dam/si/220587/mb_sub.jpg",
-   "checkedAt": "2026-12-11T06:34:49.607Z",
+   "checkedAt": "2026-12-12T06:25:48.221Z",
    "matchConfidence": "medium",
    "fs": "2026-12-04",
    "h": [
@@ -13321,8 +13327,8 @@
    "unitText": "4,16 €/1 kg",
    "kind": "redna",
    "url": "https://www.hofer.si/izdelek/happy-harvest-proteinske-tortilje-000000000000567323",
-   "img": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/png/scaleWidth/400/9ae2833d-5e01-4f3a-bc09-e9f10804c162/happy-harvest-proteinske-tortilje",
-   "checkedAt": "2026-12-11T06:34:49.607Z",
+   "img": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/400/c18b6b21-221b-47f1-9f14-7fd4b86148c2/happy-harvest-proteinske-tortilje",
+   "checkedAt": "2026-12-12T06:25:48.221Z",
    "matchConfidence": "medium",
    "fs": "2026-12-05",
    "h": [
@@ -13350,7 +13356,7 @@
    "kind": "akcija",
    "url": "https://online.spar.si/p/papirnate-brisace-2-slojne-teta-violeta-21-480865",
    "img": "https://cdn1.interspar.at/cachableservlets/articleImage.dam/si/480865/mb_sub.jpg",
-   "checkedAt": "2026-12-11T06:34:49.607Z",
+   "checkedAt": "2026-12-12T06:25:48.221Z",
    "matchConfidence": "medium",
    "fs": "2026-12-05",
    "h": [
@@ -13424,7 +13430,7 @@
    "validFrom": "2026-12-10",
    "validTo": "2026-12-16",
    "url": "https://www.eurospin.si/akcije/",
-   "checkedAt": "2026-12-11T06:34:49.607Z",
+   "checkedAt": "2026-12-12T06:25:48.221Z",
    "matchConfidence": "medium",
    "fs": "2026-12-07",
    "h": [
@@ -13452,7 +13458,7 @@
    "validTo": "2026-12-16",
    "url": "https://www.lidl.si/p/nasa-mesnica-sveze-pusto-goveje-mleto-meso/p11258705",
    "img": "https://www.lidl.si/assets/gcp9eb0203edbc841a5819078655803f69f.png",
-   "checkedAt": "2026-12-11T06:34:49.607Z",
+   "checkedAt": "2026-12-12T06:25:48.221Z",
    "matchConfidence": "medium",
    "fs": "2026-12-08",
    "h": [
@@ -13478,7 +13484,7 @@
    "validTo": "2026-12-16",
    "url": "https://www.lidl.si/p/floralys-kuhinjske-brisacke-xxl/p11008031",
    "img": "https://www.lidl.si/assets/gcpba9ebec0b26e4e418f3ee3f92cecaacf.png",
-   "checkedAt": "2026-12-11T06:34:49.607Z",
+   "checkedAt": "2026-12-12T06:25:48.221Z",
    "matchConfidence": "medium",
    "fs": "2026-12-08",
    "h": [
@@ -13504,7 +13510,7 @@
    "validTo": "2026-12-16",
    "url": "https://www.lidl.si/p/palmolive-gel-za-prhanje/p11702742",
    "img": "https://www.lidl.si/assets/gcpf262f1b16ea64c24ac7b93fa46b72129.png",
-   "checkedAt": "2026-12-11T06:34:49.607Z",
+   "checkedAt": "2026-12-12T06:25:48.221Z",
    "matchConfidence": "medium",
    "fs": "2026-12-08",
    "h": [
@@ -13555,7 +13561,7 @@
    "kind": "akcija",
    "url": "https://online.spar.si/p/kakao-prah-kras-100g-251448",
    "img": "https://cdn1.interspar.at/cachableservlets/articleImage.dam/si/251448/mb_sub.jpg",
-   "checkedAt": "2026-12-11T06:34:49.607Z",
+   "checkedAt": "2026-12-12T06:25:48.221Z",
    "matchConfidence": "medium",
    "fs": "2026-12-09",
    "h": [
@@ -13604,7 +13610,7 @@
    "price": 2.79,
    "kind": "akcija",
    "url": "https://www.tus.si/izdelki/gel-za-prhanje-kopel-langelica-happy-xmas-pomaranca-in-kakav-500-ml/",
-   "checkedAt": "2026-12-11T06:34:49.607Z",
+   "checkedAt": "2026-12-12T06:25:48.221Z",
    "matchConfidence": "medium",
    "fs": "2026-12-09",
    "h": [
@@ -13654,7 +13660,7 @@
    "price": 0.99,
    "kind": "akcija",
    "url": "https://www.tus.si/izdelki/alpsko-mleko-pol-posneto-1-5-m-m-1-l/",
-   "checkedAt": "2026-12-11T06:34:49.607Z",
+   "checkedAt": "2026-12-12T06:25:48.221Z",
    "matchConfidence": "medium",
    "fs": "2026-12-09",
    "h": [
@@ -13708,7 +13714,7 @@
    "price": 1.39,
    "kind": "akcija",
    "url": "https://www.tus.si/izdelki/zobna-krema-colgate-triple-action-75-ml/",
-   "checkedAt": "2026-12-11T06:34:49.607Z",
+   "checkedAt": "2026-12-12T06:25:48.221Z",
    "matchConfidence": "medium",
    "fs": "2026-12-09",
    "h": [
@@ -13735,7 +13741,7 @@
    "price": 3.29,
    "kind": "akcija",
    "url": "https://www.tus.si/izdelki/mleto-meso-tus-mesano-pakirano-500-g/",
-   "checkedAt": "2026-12-11T06:34:49.607Z",
+   "checkedAt": "2026-12-12T06:25:48.221Z",
    "matchConfidence": "medium",
    "fs": "2026-12-09",
    "h": [
@@ -13765,7 +13771,7 @@
    "kind": "redna",
    "url": "https://mercatoronline.si/izdelek/8199175/mleto-mesano-meso-mercator",
    "img": "https://mercatoronline.si/img/cache/products/8761/product_small_image/00395134.jpg",
-   "checkedAt": "2026-12-11T06:34:49.607Z",
+   "checkedAt": "2026-12-12T06:25:48.221Z",
    "matchConfidence": "medium",
    "fs": "2026-12-10",
    "h": [
@@ -13794,7 +13800,7 @@
    "validTo": "2026-12-16",
    "url": "https://www.lidl.si/p/univerzalno-cistilo/p11260117",
    "img": "https://www.lidl.si/assets/gcp00eb78a20e0b4d1e8f180801dc1e37a0.png",
-   "checkedAt": "2026-12-11T06:34:49.607Z",
+   "checkedAt": "2026-12-12T06:25:48.221Z",
    "matchConfidence": "medium",
    "fs": "2026-12-10",
    "h": [
@@ -13818,7 +13824,7 @@
    "promoPrice": 6.99,
    "kind": "akcija",
    "url": "https://www.tus.si/izdelki/sampon-head-shoulders-apple-800-ml/",
-   "checkedAt": "2026-12-11T06:34:49.607Z",
+   "checkedAt": "2026-12-12T06:25:48.221Z",
    "matchConfidence": "medium",
    "fs": "2026-12-10",
    "h": [
@@ -13841,7 +13847,7 @@
    "promoPrice": 6.99,
    "kind": "akcija",
    "url": "https://www.tus.si/izdelki/sampon-head-shoulders-citrus-800-ml/",
-   "checkedAt": "2026-12-11T06:34:49.607Z",
+   "checkedAt": "2026-12-12T06:25:48.221Z",
    "matchConfidence": "medium",
    "fs": "2026-12-10",
    "h": [
@@ -13864,7 +13870,7 @@
    "promoPrice": 10.99,
    "kind": "akcija",
    "url": "https://www.tus.si/izdelki/pralni-prasek-ariel-mountain-spring-40-pranj-22-kg/",
-   "checkedAt": "2026-12-11T06:34:49.607Z",
+   "checkedAt": "2026-12-12T06:25:48.221Z",
    "matchConfidence": "medium",
    "fs": "2026-12-10",
    "h": [
@@ -13887,7 +13893,7 @@
    "promoPrice": 10.99,
    "kind": "akcija",
    "url": "https://www.tus.si/izdelki/pralni-prasek-ariel-oxi-effect-35-pranj-1925-kg/",
-   "checkedAt": "2026-12-11T06:34:49.607Z",
+   "checkedAt": "2026-12-12T06:25:48.221Z",
    "matchConfidence": "medium",
    "fs": "2026-12-10",
    "h": [
@@ -13911,7 +13917,7 @@
    "kind": "redna",
    "url": "https://mercatoronline.si/izdelek/12190760/kumare-cena-za-kg",
    "img": "https://mercatoronline.si/img/cache/products/5636/product_small_image/00338196.jpg",
-   "checkedAt": "2026-12-11T06:34:49.607Z",
+   "checkedAt": "2026-12-12T06:25:48.221Z",
    "matchConfidence": "medium",
    "fs": "2026-12-11",
    "h": [
@@ -13936,7 +13942,7 @@
    "kind": "redna",
    "url": "https://mercatoronline.si/izdelek/16823906/kaki-persimon-cena-za-kg",
    "img": "https://mercatoronline.si/img/cache//markers/discount_marker_small/oznacevalec_80x_px20.png",
-   "checkedAt": "2026-12-11T06:34:49.607Z",
+   "checkedAt": "2026-12-12T06:25:48.221Z",
    "matchConfidence": "medium",
    "fs": "2026-12-11",
    "h": [
@@ -13961,7 +13967,7 @@
    "kind": "redna",
    "url": "https://online.spar.si/p/kuhinjske-brisace-3-slojne-7v1-professional-lovely-21-590756",
    "img": "https://cdn1.interspar.at/cachableservlets/articleImage.dam/si/590756/mb_sub.jpg",
-   "checkedAt": "2026-12-11T06:34:49.607Z",
+   "checkedAt": "2026-12-12T06:25:48.221Z",
    "matchConfidence": "medium",
    "fs": "2026-12-11",
    "h": [
@@ -13992,6 +13998,193 @@
     {
      "d": "2026-12-11",
      "p": 6.99
+    }
+   ]
+  },
+  {
+   "store": "SPAR",
+   "food": "Toaletni papir",
+   "sku": "633886",
+   "name": "TOALETNI PAPIR 3-SLOJNI SOFT TOUCH, LOVELY, 200 LIST.,10/1",
+   "amount": 10,
+   "unit": "kos",
+   "pack": "10 kos",
+   "price": 2.95,
+   "regularPrice": 3.99,
+   "promoPrice": 2.95,
+   "unitPrice": 0.29,
+   "unitText": "10KOS (KOS za 0,29 €) (PC30 KOS za 0,40 €).",
+   "lowest30": 3.99,
+   "kind": "akcija",
+   "url": "https://online.spar.si/p/toaletni-papir-3-slojni-soft-touch-lovely-200-list101-633886",
+   "img": "https://cdn1.interspar.at/cachableservlets/articleImage.dam/si/633886/mb_sub.jpg",
+   "checkedAt": "2026-12-12T06:25:48.221Z",
+   "matchConfidence": "medium",
+   "fs": "2026-12-12",
+   "h": [
+    {
+     "d": "2026-12-12",
+     "p": 2.95
+    }
+   ],
+   "imgSource": "trgovina"
+  },
+  {
+   "store": "Lidl",
+   "food": "Banane",
+   "name": "Banane",
+   "amount": 1,
+   "unit": "kg",
+   "pack": "1 kg",
+   "price": 0.99,
+   "regularPrice": 1.39,
+   "promoPrice": 0.99,
+   "unitPrice": 0.99,
+   "unitText": "za kg",
+   "kind": "akcija",
+   "validFrom": "2026-12-17",
+   "validTo": "2026-12-19",
+   "url": "https://www.lidl.si/p/banane/p11150766",
+   "img": "https://www.lidl.si/assets/gcpa92e1e14ecce4de795e9cdd5232f117a.png",
+   "checkedAt": "2026-12-12T06:25:48.221Z",
+   "matchConfidence": "medium",
+   "fs": "2026-12-12",
+   "h": [
+    {
+     "d": "2026-12-12",
+     "p": 0.99
+    }
+   ],
+   "imgSource": "trgovina"
+  },
+  {
+   "store": "Lidl",
+   "food": "Drugo mleto meso",
+   "name": "Puranje mleto meso",
+   "amount": 0.5,
+   "unit": "kg",
+   "pack": "0,5 kg",
+   "price": 3.19,
+   "regularPrice": 3.99,
+   "promoPrice": 3.19,
+   "unitPrice": 6.38,
+   "unitText": "1 kg = 6,38",
+   "kind": "akcija",
+   "validFrom": "2026-12-21",
+   "validTo": "2026-12-24",
+   "url": "https://www.lidl.si/p/puranje-mleto-meso/p11263960",
+   "img": "https://www.lidl.si/assets/gcpa37f917065aa4260b79a1626fd947de8.png",
+   "checkedAt": "2026-12-12T06:25:48.221Z",
+   "matchConfidence": "medium",
+   "fs": "2026-12-12",
+   "h": [
+    {
+     "d": "2026-12-12",
+     "p": 3.19
+    }
+   ],
+   "imgSource": "trgovina"
+  },
+  {
+   "store": "Lidl",
+   "food": "Drugo mleto meso",
+   "name": "Pusto mleto mešano meso",
+   "amount": 0.42,
+   "unit": "kg",
+   "pack": "0,42 kg",
+   "price": 2.99,
+   "regularPrice": 3.45,
+   "promoPrice": 2.99,
+   "unitPrice": 7.12,
+   "unitText": "1 kg = 7,12",
+   "kind": "akcija",
+   "validFrom": "2026-12-17",
+   "validTo": "2026-12-24",
+   "url": "https://www.lidl.si/p/sveze-meso-pusto-mleto-mesano-meso/p11257343",
+   "img": "https://www.lidl.si/assets/gcp60c8386b8a9348be8bfb6645e890c07a.png",
+   "checkedAt": "2026-12-12T06:25:48.221Z",
+   "matchConfidence": "medium",
+   "fs": "2026-12-12",
+   "h": [
+    {
+     "d": "2026-12-12",
+     "p": 2.99
+    }
+   ],
+   "imgSource": "trgovina"
+  },
+  {
+   "store": "Lidl",
+   "food": "Pralni gel",
+   "name": "Gel za pranje perila XXL",
+   "amount": 1.602,
+   "unit": "l",
+   "pack": "1,602 l",
+   "price": 3.99,
+   "unitPrice": 2.49,
+   "unitText": "1 l = 2,49",
+   "kind": "redna",
+   "validFrom": "2026-12-17",
+   "validTo": "2026-12-24",
+   "url": "https://www.lidl.si/p/duel-gel-za-pranje-perila-xxl/p11259144",
+   "img": "https://www.lidl.si/assets/gcp5abfe8a4c9ab4e3dad7ead8829040e2b.png",
+   "checkedAt": "2026-12-12T06:25:48.221Z",
+   "matchConfidence": "medium",
+   "fs": "2026-12-12",
+   "h": [
+    {
+     "d": "2026-12-12",
+     "p": 3.99
+    }
+   ],
+   "imgSource": "trgovina"
+  },
+  {
+   "store": "Lidl",
+   "food": "Pralni gel",
+   "name": "Gel za pranje perila XXL",
+   "amount": 3.902,
+   "unit": "l",
+   "pack": "3,902 l",
+   "price": 9.99,
+   "unitPrice": 2.56,
+   "unitText": "1 l = 2,56",
+   "kind": "redna",
+   "validFrom": "2026-12-17",
+   "validTo": "2026-12-24",
+   "url": "https://www.lidl.si/p/gel-za-pranje-perila-xxl/p11259156",
+   "img": "https://www.lidl.si/assets/gcp33e1b257470f4e08947749e4f3fef415.png",
+   "checkedAt": "2026-12-12T06:25:48.221Z",
+   "matchConfidence": "medium",
+   "fs": "2026-12-12",
+   "h": [
+    {
+     "d": "2026-12-12",
+     "p": 9.99
+    }
+   ],
+   "imgSource": "trgovina"
+  },
+  {
+   "store": "Tuš",
+   "food": "Gel za prhanje",
+   "sku": "409859",
+   "name": "Gel za prhanje Fa, Mystic Moments, 400 ml",
+   "amount": 400,
+   "unit": "ml",
+   "pack": "400 ml",
+   "price": 2.49,
+   "regularPrice": 4.19,
+   "promoPrice": 2.49,
+   "kind": "akcija",
+   "url": "https://www.tus.si/izdelki/gel-za-prhanje-fa-mystic-moments-400-ml/",
+   "checkedAt": "2026-12-12T06:25:48.221Z",
+   "matchConfidence": "medium",
+   "fs": "2026-12-12",
+   "h": [
+    {
+     "d": "2026-12-12",
+     "p": 2.49
     }
    ]
   }
